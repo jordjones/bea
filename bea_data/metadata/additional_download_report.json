@@ -1,0 +1,103 @@
+{
+  "download_date": "2026-01-27T22:54:35.538225",
+  "total_files": 18,
+  "total_requests": 19,
+  "files": [
+    {
+      "dataset": "InputOutput",
+      "file": "table_56_2017.parquet",
+      "records": 272
+    },
+    {
+      "dataset": "InputOutput",
+      "file": "table_57_2017.parquet",
+      "records": 5256
+    },
+    {
+      "dataset": "InputOutput",
+      "file": "table_58_2017.parquet",
+      "records": 306
+    },
+    {
+      "dataset": "InputOutput",
+      "file": "table_59_2017.parquet",
+      "records": 5402
+    },
+    {
+      "dataset": "InputOutput",
+      "file": "table_60_2017.parquet",
+      "records": 240
+    },
+    {
+      "dataset": "InputOutput",
+      "file": "table_61_2017.parquet",
+      "records": 5112
+    },
+    {
+      "dataset": "InputOutput",
+      "file": "table_56_2012.parquet",
+      "records": 272
+    },
+    {
+      "dataset": "InputOutput",
+      "file": "table_57_2012.parquet",
+      "records": 5256
+    },
+    {
+      "dataset": "InputOutput",
+      "file": "table_58_2012.parquet",
+      "records": 306
+    },
+    {
+      "dataset": "InputOutput",
+      "file": "table_59_2012.parquet",
+      "records": 5402
+    },
+    {
+      "dataset": "InputOutput",
+      "file": "table_60_2012.parquet",
+      "records": 240
+    },
+    {
+      "dataset": "InputOutput",
+      "file": "table_61_2012.parquet",
+      "records": 5112
+    },
+    {
+      "dataset": "InputOutput",
+      "file": "table_56_2007.parquet",
+      "records": 272
+    },
+    {
+      "dataset": "InputOutput",
+      "file": "table_57_2007.parquet",
+      "records": 5256
+    },
+    {
+      "dataset": "InputOutput",
+      "file": "table_58_2007.parquet",
+      "records": 306
+    },
+    {
+      "dataset": "InputOutput",
+      "file": "table_59_2007.parquet",
+      "records": 5402
+    },
+    {
+      "dataset": "InputOutput",
+      "file": "table_60_2007.parquet",
+      "records": 240
+    },
+    {
+      "dataset": "InputOutput",
+      "file": "table_61_2007.parquet",
+      "records": 5112
+    }
+  ],
+  "by_dataset": {
+    "InputOutput": {
+      "files": 18,
+      "records": 49764
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "generated": "2026-01-27T22:55:46.091474",
+  "gdp": {
+    "period": "2025Q3",
+    "value": 31.098027,
+    "unit": "Trillions"
+  },
+  "growth": {
+    "period": "2025Q3",
+    "value": 4.4,
+    "unit": "Percent"
+  },
+  "consumption_share": {
+    "period": "2025Q3",
+    "value": 67.88586941544555,
+    "unit": "Percent of GDP"
+  },
+  "historical_avg": {
+    "period": "Last 5 years",
+    "value": 3.18,
+    "unit": "Average % Growth"
+  }
+}
