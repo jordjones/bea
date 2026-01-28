@@ -64,6 +64,7 @@ class Phase1Downloader:
                         self.api_key,
                         datasetname='GDPbyIndustry',
                         TableID=table_id,
+                        Industry='ALL',  # Required parameter
                         Frequency=freq,
                         Year='X'  # All years
                     )

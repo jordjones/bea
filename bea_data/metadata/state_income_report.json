@@ -1,0 +1,333 @@
+{
+  "phase": "state-income",
+  "date": "2026-01-28T05:51:36.419729",
+  "pattern": "{state}PCPI",
+  "downloaded": [
+    {
+      "state": "Michigan",
+      "state_code": "MI",
+      "measure": "PCPI",
+      "series_id": "MIPCPI",
+      "records": 96,
+      "file": "bea_data/regional/states/MI/PCPI.parquet"
+    },
+    {
+      "state": "Minnesota",
+      "state_code": "MN",
+      "measure": "PCPI",
+      "series_id": "MNPCPI",
+      "records": 96,
+      "file": "bea_data/regional/states/MN/PCPI.parquet"
+    },
+    {
+      "state": "Mississippi",
+      "state_code": "MS",
+      "measure": "PCPI",
+      "series_id": "MSPCPI",
+      "records": 96,
+      "file": "bea_data/regional/states/MS/PCPI.parquet"
+    },
+    {
+      "state": "Missouri",
+      "state_code": "MO",
+      "measure": "PCPI",
+      "series_id": "MOPCPI",
+      "records": 96,
+      "file": "bea_data/regional/states/MO/PCPI.parquet"
+    },
+    {
+      "state": "Montana",
+      "state_code": "MT",
+      "measure": "PCPI",
+      "series_id": "MTPCPI",
+      "records": 96,
+      "file": "bea_data/regional/states/MT/PCPI.parquet"
+    },
+    {
+      "state": "Nebraska",
+      "state_code": "NE",
+      "measure": "PCPI",
+      "series_id": "NEPCPI",
+      "records": 96,
+      "file": "bea_data/regional/states/NE/PCPI.parquet"
+    },
+    {
+      "state": "Nevada",
+      "state_code": "NV",
+      "measure": "PCPI",
+      "series_id": "NVPCPI",
+      "records": 96,
+      "file": "bea_data/regional/states/NV/PCPI.parquet"
+    },
+    {
+      "state": "New Hampshire",
+      "state_code": "NH",
+      "measure": "PCPI",
+      "series_id": "NHPCPI",
+      "records": 96,
+      "file": "bea_data/regional/states/NH/PCPI.parquet"
+    },
+    {
+      "state": "New Jersey",
+      "state_code": "NJ",
+      "measure": "PCPI",
+      "series_id": "NJPCPI",
+      "records": 96,
+      "file": "bea_data/regional/states/NJ/PCPI.parquet"
+    },
+    {
+      "state": "New Mexico",
+      "state_code": "NM",
+      "measure": "PCPI",
+      "series_id": "NMPCPI",
+      "records": 96,
+      "file": "bea_data/regional/states/NM/PCPI.parquet"
+    },
+    {
+      "state": "New York",
+      "state_code": "NY",
+      "measure": "PCPI",
+      "series_id": "NYPCPI",
+      "records": 96,
+      "file": "bea_data/regional/states/NY/PCPI.parquet"
+    },
+    {
+      "state": "North Carolina",
+      "state_code": "NC",
+      "measure": "PCPI",
+      "series_id": "NCPCPI",
+      "records": 96,
+      "file": "bea_data/regional/states/NC/PCPI.parquet"
+    },
+    {
+      "state": "North Dakota",
+      "state_code": "ND",
+      "measure": "PCPI",
+      "series_id": "NDPCPI",
+      "records": 96,
+      "file": "bea_data/regional/states/ND/PCPI.parquet"
+    },
+    {
+      "state": "Ohio",
+      "state_code": "OH",
+      "measure": "PCPI",
+      "series_id": "OHPCPI",
+      "records": 96,
+      "file": "bea_data/regional/states/OH/PCPI.parquet"
+    },
+    {
+      "state": "Oklahoma",
+      "state_code": "OK",
+      "measure": "PCPI",
+      "series_id": "OKPCPI",
+      "records": 96,
+      "file": "bea_data/regional/states/OK/PCPI.parquet"
+    },
+    {
+      "state": "Oregon",
+      "state_code": "OR",
+      "measure": "PCPI",
+      "series_id": "ORPCPI",
+      "records": 96,
+      "file": "bea_data/regional/states/OR/PCPI.parquet"
+    },
+    {
+      "state": "Pennsylvania",
+      "state_code": "PA",
+      "measure": "PCPI",
+      "series_id": "PAPCPI",
+      "records": 96,
+      "file": "bea_data/regional/states/PA/PCPI.parquet"
+    },
+    {
+      "state": "Rhode Island",
+      "state_code": "RI",
+      "measure": "PCPI",
+      "series_id": "RIPCPI",
+      "records": 96,
+      "file": "bea_data/regional/states/RI/PCPI.parquet"
+    },
+    {
+      "state": "South Carolina",
+      "state_code": "SC",
+      "measure": "PCPI",
+      "series_id": "SCPCPI",
+      "records": 96,
+      "file": "bea_data/regional/states/SC/PCPI.parquet"
+    },
+    {
+      "state": "South Dakota",
+      "state_code": "SD",
+      "measure": "PCPI",
+      "series_id": "SDPCPI",
+      "records": 96,
+      "file": "bea_data/regional/states/SD/PCPI.parquet"
+    },
+    {
+      "state": "Tennessee",
+      "state_code": "TN",
+      "measure": "PCPI",
+      "series_id": "TNPCPI",
+      "records": 96,
+      "file": "bea_data/regional/states/TN/PCPI.parquet"
+    },
+    {
+      "state": "Texas",
+      "state_code": "TX",
+      "measure": "PCPI",
+      "series_id": "TXPCPI",
+      "records": 96,
+      "file": "bea_data/regional/states/TX/PCPI.parquet"
+    },
+    {
+      "state": "Utah",
+      "state_code": "UT",
+      "measure": "PCPI",
+      "series_id": "UTPCPI",
+      "records": 96,
+      "file": "bea_data/regional/states/UT/PCPI.parquet"
+    }
+  ],
+  "errors": [
+    {
+      "state": "AL",
+      "series_id": "ALPCPI",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "state": "AK",
+      "series_id": "AKPCPI",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "state": "AZ",
+      "series_id": "AZPCPI",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "state": "AR",
+      "series_id": "ARPCPI",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "state": "CA",
+      "series_id": "CAPCPI",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "state": "CO",
+      "series_id": "COPCPI",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "state": "CT",
+      "series_id": "CTPCPI",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "state": "DE",
+      "series_id": "DEPCPI",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "state": "FL",
+      "series_id": "FLPCPI",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "state": "GA",
+      "series_id": "GAPCPI",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "state": "HI",
+      "series_id": "HIPCPI",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "state": "ID",
+      "series_id": "IDPCPI",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "state": "IL",
+      "series_id": "ILPCPI",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "state": "IN",
+      "series_id": "INPCPI",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "state": "IA",
+      "series_id": "IAPCPI",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "state": "KS",
+      "series_id": "KSPCPI",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "state": "KY",
+      "series_id": "KYPCPI",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "state": "LA",
+      "series_id": "LAPCPI",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "state": "ME",
+      "series_id": "MEPCPI",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "state": "MD",
+      "series_id": "MDPCPI",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "state": "MA",
+      "series_id": "MAPCPI",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "state": "VT",
+      "series_id": "VTPCPI",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "state": "VA",
+      "series_id": "VAPCPI",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "state": "WA",
+      "series_id": "WAPCPI",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "state": "WV",
+      "series_id": "WVPCPI",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "state": "WI",
+      "series_id": "WIPCPI",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "state": "WY",
+      "series_id": "WYPCPI",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "state": "DC",
+      "series_id": "DCPCPI",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    }
+  ]
+}

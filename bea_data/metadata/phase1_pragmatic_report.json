@@ -1,0 +1,19 @@
+{
+  "phase": "1-pragmatic",
+  "completion_date": "2026-01-28T01:11:31.791387",
+  "total_files": 1,
+  "total_requests": 1,
+  "files": [
+    {
+      "dataset": "NIPA",
+      "file": "T40100_all_years_Q.parquet",
+      "records": 8860
+    }
+  ],
+  "by_dataset": {
+    "NIPA": {
+      "files": 1,
+      "records": 8860
+    }
+  }
+}

@@ -1,0 +1,1088 @@
+{
+  "phase": "intl-services-trade",
+  "date": "2026-01-28T06:11:52.762180",
+  "downloaded": [
+    {
+      "indicator": "AllServicesTrade",
+      "description": "Total Services Trade",
+      "partner": "Canada",
+      "trade_type": "Exports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/AllServicesTrade_Canada_Exports_A.parquet"
+    },
+    {
+      "indicator": "AllServicesTrade",
+      "description": "Total Services Trade",
+      "partner": "Canada",
+      "trade_type": "Imports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/AllServicesTrade_Canada_Imports_A.parquet"
+    },
+    {
+      "indicator": "AllServicesTrade",
+      "description": "Total Services Trade",
+      "partner": "Mexico",
+      "trade_type": "Exports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/AllServicesTrade_Mexico_Exports_A.parquet"
+    },
+    {
+      "indicator": "AllServicesTrade",
+      "description": "Total Services Trade",
+      "partner": "Mexico",
+      "trade_type": "Imports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/AllServicesTrade_Mexico_Imports_A.parquet"
+    },
+    {
+      "indicator": "AllServicesTrade",
+      "description": "Total Services Trade",
+      "partner": "China",
+      "trade_type": "Exports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/AllServicesTrade_China_Exports_A.parquet"
+    },
+    {
+      "indicator": "AllServicesTrade",
+      "description": "Total Services Trade",
+      "partner": "China",
+      "trade_type": "Imports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/AllServicesTrade_China_Imports_A.parquet"
+    },
+    {
+      "indicator": "AllServicesTrade",
+      "description": "Total Services Trade",
+      "partner": "Japan",
+      "trade_type": "Exports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/AllServicesTrade_Japan_Exports_A.parquet"
+    },
+    {
+      "indicator": "AllServicesTrade",
+      "description": "Total Services Trade",
+      "partner": "Japan",
+      "trade_type": "Imports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/AllServicesTrade_Japan_Imports_A.parquet"
+    },
+    {
+      "indicator": "AllServicesTrade",
+      "description": "Total Services Trade",
+      "partner": "Germany",
+      "trade_type": "Exports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/AllServicesTrade_Germany_Exports_A.parquet"
+    },
+    {
+      "indicator": "AllServicesTrade",
+      "description": "Total Services Trade",
+      "partner": "Germany",
+      "trade_type": "Imports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/AllServicesTrade_Germany_Imports_A.parquet"
+    },
+    {
+      "indicator": "AllServicesTrade",
+      "description": "Total Services Trade",
+      "partner": "UnitedKingdom",
+      "trade_type": "Exports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/AllServicesTrade_UnitedKingdom_Exports_A.parquet"
+    },
+    {
+      "indicator": "AllServicesTrade",
+      "description": "Total Services Trade",
+      "partner": "UnitedKingdom",
+      "trade_type": "Imports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/AllServicesTrade_UnitedKingdom_Imports_A.parquet"
+    },
+    {
+      "indicator": "TravelServices",
+      "description": "Travel Services",
+      "partner": "Canada",
+      "trade_type": "Exports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/TravelServices_Canada_Exports_A.parquet"
+    },
+    {
+      "indicator": "TravelServices",
+      "description": "Travel Services",
+      "partner": "Canada",
+      "trade_type": "Imports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/TravelServices_Canada_Imports_A.parquet"
+    },
+    {
+      "indicator": "TravelServices",
+      "description": "Travel Services",
+      "partner": "Mexico",
+      "trade_type": "Exports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/TravelServices_Mexico_Exports_A.parquet"
+    },
+    {
+      "indicator": "TravelServices",
+      "description": "Travel Services",
+      "partner": "Mexico",
+      "trade_type": "Imports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/TravelServices_Mexico_Imports_A.parquet"
+    },
+    {
+      "indicator": "TravelServices",
+      "description": "Travel Services",
+      "partner": "China",
+      "trade_type": "Exports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/TravelServices_China_Exports_A.parquet"
+    },
+    {
+      "indicator": "TravelServices",
+      "description": "Travel Services",
+      "partner": "China",
+      "trade_type": "Imports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/TravelServices_China_Imports_A.parquet"
+    },
+    {
+      "indicator": "TravelServices",
+      "description": "Travel Services",
+      "partner": "Japan",
+      "trade_type": "Exports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/TravelServices_Japan_Exports_A.parquet"
+    },
+    {
+      "indicator": "TravelServices",
+      "description": "Travel Services",
+      "partner": "Japan",
+      "trade_type": "Imports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/TravelServices_Japan_Imports_A.parquet"
+    },
+    {
+      "indicator": "TravelServices",
+      "description": "Travel Services",
+      "partner": "Germany",
+      "trade_type": "Exports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/TravelServices_Germany_Exports_A.parquet"
+    },
+    {
+      "indicator": "TravelServices",
+      "description": "Travel Services",
+      "partner": "Germany",
+      "trade_type": "Imports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/TravelServices_Germany_Imports_A.parquet"
+    },
+    {
+      "indicator": "TravelServices",
+      "description": "Travel Services",
+      "partner": "UnitedKingdom",
+      "trade_type": "Exports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/TravelServices_UnitedKingdom_Exports_A.parquet"
+    },
+    {
+      "indicator": "TravelServices",
+      "description": "Travel Services",
+      "partner": "UnitedKingdom",
+      "trade_type": "Imports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/TravelServices_UnitedKingdom_Imports_A.parquet"
+    },
+    {
+      "indicator": "TransportServices",
+      "description": "Transport Services",
+      "partner": "Canada",
+      "trade_type": "Exports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/TransportServices_Canada_Exports_A.parquet"
+    },
+    {
+      "indicator": "TransportServices",
+      "description": "Transport Services",
+      "partner": "Canada",
+      "trade_type": "Imports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/TransportServices_Canada_Imports_A.parquet"
+    },
+    {
+      "indicator": "TransportServices",
+      "description": "Transport Services",
+      "partner": "Mexico",
+      "trade_type": "Exports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/TransportServices_Mexico_Exports_A.parquet"
+    },
+    {
+      "indicator": "TransportServices",
+      "description": "Transport Services",
+      "partner": "Mexico",
+      "trade_type": "Imports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/TransportServices_Mexico_Imports_A.parquet"
+    },
+    {
+      "indicator": "TransportServices",
+      "description": "Transport Services",
+      "partner": "China",
+      "trade_type": "Exports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/TransportServices_China_Exports_A.parquet"
+    },
+    {
+      "indicator": "TransportServices",
+      "description": "Transport Services",
+      "partner": "China",
+      "trade_type": "Imports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/TransportServices_China_Imports_A.parquet"
+    },
+    {
+      "indicator": "TransportServices",
+      "description": "Transport Services",
+      "partner": "Japan",
+      "trade_type": "Exports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/TransportServices_Japan_Exports_A.parquet"
+    },
+    {
+      "indicator": "TransportServices",
+      "description": "Transport Services",
+      "partner": "Japan",
+      "trade_type": "Imports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/TransportServices_Japan_Imports_A.parquet"
+    },
+    {
+      "indicator": "TransportServices",
+      "description": "Transport Services",
+      "partner": "Germany",
+      "trade_type": "Exports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/TransportServices_Germany_Exports_A.parquet"
+    },
+    {
+      "indicator": "TransportServices",
+      "description": "Transport Services",
+      "partner": "Germany",
+      "trade_type": "Imports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/TransportServices_Germany_Imports_A.parquet"
+    },
+    {
+      "indicator": "TransportServices",
+      "description": "Transport Services",
+      "partner": "UnitedKingdom",
+      "trade_type": "Exports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/TransportServices_UnitedKingdom_Exports_A.parquet"
+    },
+    {
+      "indicator": "TransportServices",
+      "description": "Transport Services",
+      "partner": "UnitedKingdom",
+      "trade_type": "Imports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/TransportServices_UnitedKingdom_Imports_A.parquet"
+    },
+    {
+      "indicator": "InsuranceServices",
+      "description": "Insurance Services",
+      "partner": "Canada",
+      "trade_type": "Exports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/InsuranceServices_Canada_Exports_A.parquet"
+    },
+    {
+      "indicator": "InsuranceServices",
+      "description": "Insurance Services",
+      "partner": "Canada",
+      "trade_type": "Imports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/InsuranceServices_Canada_Imports_A.parquet"
+    },
+    {
+      "indicator": "InsuranceServices",
+      "description": "Insurance Services",
+      "partner": "Mexico",
+      "trade_type": "Exports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/InsuranceServices_Mexico_Exports_A.parquet"
+    },
+    {
+      "indicator": "InsuranceServices",
+      "description": "Insurance Services",
+      "partner": "Mexico",
+      "trade_type": "Imports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/InsuranceServices_Mexico_Imports_A.parquet"
+    },
+    {
+      "indicator": "InsuranceServices",
+      "description": "Insurance Services",
+      "partner": "China",
+      "trade_type": "Exports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/InsuranceServices_China_Exports_A.parquet"
+    },
+    {
+      "indicator": "InsuranceServices",
+      "description": "Insurance Services",
+      "partner": "China",
+      "trade_type": "Imports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/InsuranceServices_China_Imports_A.parquet"
+    },
+    {
+      "indicator": "InsuranceServices",
+      "description": "Insurance Services",
+      "partner": "Japan",
+      "trade_type": "Exports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/InsuranceServices_Japan_Exports_A.parquet"
+    },
+    {
+      "indicator": "InsuranceServices",
+      "description": "Insurance Services",
+      "partner": "Japan",
+      "trade_type": "Imports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/InsuranceServices_Japan_Imports_A.parquet"
+    },
+    {
+      "indicator": "InsuranceServices",
+      "description": "Insurance Services",
+      "partner": "Germany",
+      "trade_type": "Exports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/InsuranceServices_Germany_Exports_A.parquet"
+    },
+    {
+      "indicator": "InsuranceServices",
+      "description": "Insurance Services",
+      "partner": "Germany",
+      "trade_type": "Imports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/InsuranceServices_Germany_Imports_A.parquet"
+    },
+    {
+      "indicator": "InsuranceServices",
+      "description": "Insurance Services",
+      "partner": "UnitedKingdom",
+      "trade_type": "Exports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/InsuranceServices_UnitedKingdom_Exports_A.parquet"
+    },
+    {
+      "indicator": "InsuranceServices",
+      "description": "Insurance Services",
+      "partner": "UnitedKingdom",
+      "trade_type": "Imports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/InsuranceServices_UnitedKingdom_Imports_A.parquet"
+    },
+    {
+      "indicator": "FinancialServices",
+      "description": "Financial Services",
+      "partner": "Canada",
+      "trade_type": "Exports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/FinancialServices_Canada_Exports_A.parquet"
+    },
+    {
+      "indicator": "FinancialServices",
+      "description": "Financial Services",
+      "partner": "Canada",
+      "trade_type": "Imports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/FinancialServices_Canada_Imports_A.parquet"
+    },
+    {
+      "indicator": "FinancialServices",
+      "description": "Financial Services",
+      "partner": "Mexico",
+      "trade_type": "Exports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/FinancialServices_Mexico_Exports_A.parquet"
+    },
+    {
+      "indicator": "FinancialServices",
+      "description": "Financial Services",
+      "partner": "Mexico",
+      "trade_type": "Imports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/FinancialServices_Mexico_Imports_A.parquet"
+    },
+    {
+      "indicator": "FinancialServices",
+      "description": "Financial Services",
+      "partner": "China",
+      "trade_type": "Exports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/FinancialServices_China_Exports_A.parquet"
+    },
+    {
+      "indicator": "FinancialServices",
+      "description": "Financial Services",
+      "partner": "China",
+      "trade_type": "Imports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/FinancialServices_China_Imports_A.parquet"
+    },
+    {
+      "indicator": "FinancialServices",
+      "description": "Financial Services",
+      "partner": "Japan",
+      "trade_type": "Exports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/FinancialServices_Japan_Exports_A.parquet"
+    },
+    {
+      "indicator": "FinancialServices",
+      "description": "Financial Services",
+      "partner": "Japan",
+      "trade_type": "Imports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/FinancialServices_Japan_Imports_A.parquet"
+    },
+    {
+      "indicator": "FinancialServices",
+      "description": "Financial Services",
+      "partner": "Germany",
+      "trade_type": "Exports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/FinancialServices_Germany_Exports_A.parquet"
+    },
+    {
+      "indicator": "FinancialServices",
+      "description": "Financial Services",
+      "partner": "Germany",
+      "trade_type": "Imports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/FinancialServices_Germany_Imports_A.parquet"
+    },
+    {
+      "indicator": "FinancialServices",
+      "description": "Financial Services",
+      "partner": "UnitedKingdom",
+      "trade_type": "Exports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/FinancialServices_UnitedKingdom_Exports_A.parquet"
+    },
+    {
+      "indicator": "FinancialServices",
+      "description": "Financial Services",
+      "partner": "UnitedKingdom",
+      "trade_type": "Imports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/FinancialServices_UnitedKingdom_Imports_A.parquet"
+    },
+    {
+      "indicator": "Telecommunications",
+      "description": "Telecommunications",
+      "partner": "Canada",
+      "trade_type": "Exports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/Telecommunications_Canada_Exports_A.parquet"
+    },
+    {
+      "indicator": "Telecommunications",
+      "description": "Telecommunications",
+      "partner": "Canada",
+      "trade_type": "Imports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/Telecommunications_Canada_Imports_A.parquet"
+    },
+    {
+      "indicator": "Telecommunications",
+      "description": "Telecommunications",
+      "partner": "Mexico",
+      "trade_type": "Exports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/Telecommunications_Mexico_Exports_A.parquet"
+    },
+    {
+      "indicator": "Telecommunications",
+      "description": "Telecommunications",
+      "partner": "Mexico",
+      "trade_type": "Imports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/Telecommunications_Mexico_Imports_A.parquet"
+    },
+    {
+      "indicator": "Telecommunications",
+      "description": "Telecommunications",
+      "partner": "China",
+      "trade_type": "Exports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/Telecommunications_China_Exports_A.parquet"
+    },
+    {
+      "indicator": "Telecommunications",
+      "description": "Telecommunications",
+      "partner": "China",
+      "trade_type": "Imports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/Telecommunications_China_Imports_A.parquet"
+    },
+    {
+      "indicator": "Telecommunications",
+      "description": "Telecommunications",
+      "partner": "Japan",
+      "trade_type": "Exports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/Telecommunications_Japan_Exports_A.parquet"
+    },
+    {
+      "indicator": "Telecommunications",
+      "description": "Telecommunications",
+      "partner": "Japan",
+      "trade_type": "Imports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/Telecommunications_Japan_Imports_A.parquet"
+    },
+    {
+      "indicator": "Telecommunications",
+      "description": "Telecommunications",
+      "partner": "Germany",
+      "trade_type": "Exports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/Telecommunications_Germany_Exports_A.parquet"
+    },
+    {
+      "indicator": "Telecommunications",
+      "description": "Telecommunications",
+      "partner": "Germany",
+      "trade_type": "Imports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/Telecommunications_Germany_Imports_A.parquet"
+    },
+    {
+      "indicator": "Telecommunications",
+      "description": "Telecommunications",
+      "partner": "UnitedKingdom",
+      "trade_type": "Exports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/Telecommunications_UnitedKingdom_Exports_A.parquet"
+    },
+    {
+      "indicator": "Telecommunications",
+      "description": "Telecommunications",
+      "partner": "UnitedKingdom",
+      "trade_type": "Imports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/Telecommunications_UnitedKingdom_Imports_A.parquet"
+    },
+    {
+      "indicator": "ComputerServices",
+      "description": "Computer Services",
+      "partner": "Canada",
+      "trade_type": "Exports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/ComputerServices_Canada_Exports_A.parquet"
+    },
+    {
+      "indicator": "ComputerServices",
+      "description": "Computer Services",
+      "partner": "Canada",
+      "trade_type": "Imports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/ComputerServices_Canada_Imports_A.parquet"
+    },
+    {
+      "indicator": "ComputerServices",
+      "description": "Computer Services",
+      "partner": "Mexico",
+      "trade_type": "Exports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/ComputerServices_Mexico_Exports_A.parquet"
+    },
+    {
+      "indicator": "ComputerServices",
+      "description": "Computer Services",
+      "partner": "Mexico",
+      "trade_type": "Imports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/ComputerServices_Mexico_Imports_A.parquet"
+    },
+    {
+      "indicator": "ComputerServices",
+      "description": "Computer Services",
+      "partner": "China",
+      "trade_type": "Exports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/ComputerServices_China_Exports_A.parquet"
+    },
+    {
+      "indicator": "ComputerServices",
+      "description": "Computer Services",
+      "partner": "China",
+      "trade_type": "Imports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/ComputerServices_China_Imports_A.parquet"
+    },
+    {
+      "indicator": "ComputerServices",
+      "description": "Computer Services",
+      "partner": "Japan",
+      "trade_type": "Exports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/ComputerServices_Japan_Exports_A.parquet"
+    },
+    {
+      "indicator": "ComputerServices",
+      "description": "Computer Services",
+      "partner": "Japan",
+      "trade_type": "Imports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/ComputerServices_Japan_Imports_A.parquet"
+    },
+    {
+      "indicator": "ComputerServices",
+      "description": "Computer Services",
+      "partner": "Germany",
+      "trade_type": "Exports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/ComputerServices_Germany_Exports_A.parquet"
+    },
+    {
+      "indicator": "ComputerServices",
+      "description": "Computer Services",
+      "partner": "Germany",
+      "trade_type": "Imports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/ComputerServices_Germany_Imports_A.parquet"
+    },
+    {
+      "indicator": "ComputerServices",
+      "description": "Computer Services",
+      "partner": "UnitedKingdom",
+      "trade_type": "Exports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/ComputerServices_UnitedKingdom_Exports_A.parquet"
+    },
+    {
+      "indicator": "ComputerServices",
+      "description": "Computer Services",
+      "partner": "UnitedKingdom",
+      "trade_type": "Imports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/ComputerServices_UnitedKingdom_Imports_A.parquet"
+    },
+    {
+      "indicator": "RoyaltiesLicenseFees",
+      "description": "Royalties and License Fees",
+      "partner": "Canada",
+      "trade_type": "Exports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/RoyaltiesLicenseFees_Canada_Exports_A.parquet"
+    },
+    {
+      "indicator": "RoyaltiesLicenseFees",
+      "description": "Royalties and License Fees",
+      "partner": "Canada",
+      "trade_type": "Imports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/RoyaltiesLicenseFees_Canada_Imports_A.parquet"
+    },
+    {
+      "indicator": "RoyaltiesLicenseFees",
+      "description": "Royalties and License Fees",
+      "partner": "Mexico",
+      "trade_type": "Exports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/RoyaltiesLicenseFees_Mexico_Exports_A.parquet"
+    },
+    {
+      "indicator": "RoyaltiesLicenseFees",
+      "description": "Royalties and License Fees",
+      "partner": "Mexico",
+      "trade_type": "Imports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/RoyaltiesLicenseFees_Mexico_Imports_A.parquet"
+    },
+    {
+      "indicator": "RoyaltiesLicenseFees",
+      "description": "Royalties and License Fees",
+      "partner": "China",
+      "trade_type": "Exports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/RoyaltiesLicenseFees_China_Exports_A.parquet"
+    },
+    {
+      "indicator": "RoyaltiesLicenseFees",
+      "description": "Royalties and License Fees",
+      "partner": "China",
+      "trade_type": "Imports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/RoyaltiesLicenseFees_China_Imports_A.parquet"
+    },
+    {
+      "indicator": "RoyaltiesLicenseFees",
+      "description": "Royalties and License Fees",
+      "partner": "Japan",
+      "trade_type": "Exports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/RoyaltiesLicenseFees_Japan_Exports_A.parquet"
+    },
+    {
+      "indicator": "RoyaltiesLicenseFees",
+      "description": "Royalties and License Fees",
+      "partner": "Japan",
+      "trade_type": "Imports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/RoyaltiesLicenseFees_Japan_Imports_A.parquet"
+    },
+    {
+      "indicator": "RoyaltiesLicenseFees",
+      "description": "Royalties and License Fees",
+      "partner": "Germany",
+      "trade_type": "Exports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/RoyaltiesLicenseFees_Germany_Exports_A.parquet"
+    },
+    {
+      "indicator": "RoyaltiesLicenseFees",
+      "description": "Royalties and License Fees",
+      "partner": "Germany",
+      "trade_type": "Imports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/RoyaltiesLicenseFees_Germany_Imports_A.parquet"
+    },
+    {
+      "indicator": "RoyaltiesLicenseFees",
+      "description": "Royalties and License Fees",
+      "partner": "UnitedKingdom",
+      "trade_type": "Exports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/RoyaltiesLicenseFees_UnitedKingdom_Exports_A.parquet"
+    },
+    {
+      "indicator": "RoyaltiesLicenseFees",
+      "description": "Royalties and License Fees",
+      "partner": "UnitedKingdom",
+      "trade_type": "Imports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/RoyaltiesLicenseFees_UnitedKingdom_Imports_A.parquet"
+    },
+    {
+      "indicator": "OtherBusinessServices",
+      "description": "Other Business Services",
+      "partner": "Canada",
+      "trade_type": "Exports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/OtherBusinessServices_Canada_Exports_A.parquet"
+    },
+    {
+      "indicator": "OtherBusinessServices",
+      "description": "Other Business Services",
+      "partner": "Canada",
+      "trade_type": "Imports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/OtherBusinessServices_Canada_Imports_A.parquet"
+    },
+    {
+      "indicator": "OtherBusinessServices",
+      "description": "Other Business Services",
+      "partner": "Mexico",
+      "trade_type": "Exports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/OtherBusinessServices_Mexico_Exports_A.parquet"
+    },
+    {
+      "indicator": "OtherBusinessServices",
+      "description": "Other Business Services",
+      "partner": "Mexico",
+      "trade_type": "Imports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/OtherBusinessServices_Mexico_Imports_A.parquet"
+    },
+    {
+      "indicator": "OtherBusinessServices",
+      "description": "Other Business Services",
+      "partner": "China",
+      "trade_type": "Exports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/OtherBusinessServices_China_Exports_A.parquet"
+    },
+    {
+      "indicator": "OtherBusinessServices",
+      "description": "Other Business Services",
+      "partner": "China",
+      "trade_type": "Imports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/OtherBusinessServices_China_Imports_A.parquet"
+    },
+    {
+      "indicator": "OtherBusinessServices",
+      "description": "Other Business Services",
+      "partner": "Japan",
+      "trade_type": "Exports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/OtherBusinessServices_Japan_Exports_A.parquet"
+    },
+    {
+      "indicator": "OtherBusinessServices",
+      "description": "Other Business Services",
+      "partner": "Japan",
+      "trade_type": "Imports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/OtherBusinessServices_Japan_Imports_A.parquet"
+    },
+    {
+      "indicator": "OtherBusinessServices",
+      "description": "Other Business Services",
+      "partner": "Germany",
+      "trade_type": "Exports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/OtherBusinessServices_Germany_Exports_A.parquet"
+    },
+    {
+      "indicator": "OtherBusinessServices",
+      "description": "Other Business Services",
+      "partner": "Germany",
+      "trade_type": "Imports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/OtherBusinessServices_Germany_Imports_A.parquet"
+    },
+    {
+      "indicator": "OtherBusinessServices",
+      "description": "Other Business Services",
+      "partner": "UnitedKingdom",
+      "trade_type": "Exports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/OtherBusinessServices_UnitedKingdom_Exports_A.parquet"
+    },
+    {
+      "indicator": "OtherBusinessServices",
+      "description": "Other Business Services",
+      "partner": "UnitedKingdom",
+      "trade_type": "Imports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/OtherBusinessServices_UnitedKingdom_Imports_A.parquet"
+    },
+    {
+      "indicator": "GovernmentServices",
+      "description": "Government Services",
+      "partner": "Canada",
+      "trade_type": "Exports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/GovernmentServices_Canada_Exports_A.parquet"
+    },
+    {
+      "indicator": "GovernmentServices",
+      "description": "Government Services",
+      "partner": "Canada",
+      "trade_type": "Imports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/GovernmentServices_Canada_Imports_A.parquet"
+    },
+    {
+      "indicator": "GovernmentServices",
+      "description": "Government Services",
+      "partner": "Mexico",
+      "trade_type": "Exports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/GovernmentServices_Mexico_Exports_A.parquet"
+    },
+    {
+      "indicator": "GovernmentServices",
+      "description": "Government Services",
+      "partner": "Mexico",
+      "trade_type": "Imports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/GovernmentServices_Mexico_Imports_A.parquet"
+    },
+    {
+      "indicator": "GovernmentServices",
+      "description": "Government Services",
+      "partner": "China",
+      "trade_type": "Exports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/GovernmentServices_China_Exports_A.parquet"
+    },
+    {
+      "indicator": "GovernmentServices",
+      "description": "Government Services",
+      "partner": "China",
+      "trade_type": "Imports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/GovernmentServices_China_Imports_A.parquet"
+    },
+    {
+      "indicator": "GovernmentServices",
+      "description": "Government Services",
+      "partner": "Japan",
+      "trade_type": "Exports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/GovernmentServices_Japan_Exports_A.parquet"
+    },
+    {
+      "indicator": "GovernmentServices",
+      "description": "Government Services",
+      "partner": "Japan",
+      "trade_type": "Imports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/GovernmentServices_Japan_Imports_A.parquet"
+    },
+    {
+      "indicator": "GovernmentServices",
+      "description": "Government Services",
+      "partner": "Germany",
+      "trade_type": "Exports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/GovernmentServices_Germany_Exports_A.parquet"
+    },
+    {
+      "indicator": "GovernmentServices",
+      "description": "Government Services",
+      "partner": "Germany",
+      "trade_type": "Imports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/GovernmentServices_Germany_Imports_A.parquet"
+    },
+    {
+      "indicator": "GovernmentServices",
+      "description": "Government Services",
+      "partner": "UnitedKingdom",
+      "trade_type": "Exports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/GovernmentServices_UnitedKingdom_Exports_A.parquet"
+    },
+    {
+      "indicator": "GovernmentServices",
+      "description": "Government Services",
+      "partner": "UnitedKingdom",
+      "trade_type": "Imports",
+      "records": 2716,
+      "file": "bea_data/international/services_trade/GovernmentServices_UnitedKingdom_Imports_A.parquet"
+    }
+  ],
+  "errors": [
+    {
+      "indicator": "AllServicesTrade",
+      "partner": "All",
+      "trade_type": "Exports",
+      "error": "Either exactly one TypeOfService must be requested"
+    },
+    {
+      "indicator": "AllServicesTrade",
+      "partner": "All",
+      "trade_type": "Imports",
+      "error": "Either exactly one TypeOfService must be requested"
+    },
+    {
+      "indicator": "TravelServices",
+      "partner": "All",
+      "trade_type": "Exports",
+      "error": "Either exactly one TypeOfService must be requested"
+    },
+    {
+      "indicator": "TravelServices",
+      "partner": "All",
+      "trade_type": "Imports",
+      "error": "Either exactly one TypeOfService must be requested"
+    },
+    {
+      "indicator": "TransportServices",
+      "partner": "All",
+      "trade_type": "Exports",
+      "error": "Either exactly one TypeOfService must be requested"
+    },
+    {
+      "indicator": "TransportServices",
+      "partner": "All",
+      "trade_type": "Imports",
+      "error": "Either exactly one TypeOfService must be requested"
+    },
+    {
+      "indicator": "InsuranceServices",
+      "partner": "All",
+      "trade_type": "Exports",
+      "error": "Either exactly one TypeOfService must be requested"
+    },
+    {
+      "indicator": "InsuranceServices",
+      "partner": "All",
+      "trade_type": "Imports",
+      "error": "Either exactly one TypeOfService must be requested"
+    },
+    {
+      "indicator": "FinancialServices",
+      "partner": "All",
+      "trade_type": "Exports",
+      "error": "Either exactly one TypeOfService must be requested"
+    },
+    {
+      "indicator": "FinancialServices",
+      "partner": "All",
+      "trade_type": "Imports",
+      "error": "Either exactly one TypeOfService must be requested"
+    },
+    {
+      "indicator": "Telecommunications",
+      "partner": "All",
+      "trade_type": "Exports",
+      "error": "Either exactly one TypeOfService must be requested"
+    },
+    {
+      "indicator": "Telecommunications",
+      "partner": "All",
+      "trade_type": "Imports",
+      "error": "Either exactly one TypeOfService must be requested"
+    },
+    {
+      "indicator": "ComputerServices",
+      "partner": "All",
+      "trade_type": "Exports",
+      "error": "Either exactly one TypeOfService must be requested"
+    },
+    {
+      "indicator": "ComputerServices",
+      "partner": "All",
+      "trade_type": "Imports",
+      "error": "Either exactly one TypeOfService must be requested"
+    },
+    {
+      "indicator": "RoyaltiesLicenseFees",
+      "partner": "All",
+      "trade_type": "Exports",
+      "error": "Either exactly one TypeOfService must be requested"
+    },
+    {
+      "indicator": "RoyaltiesLicenseFees",
+      "partner": "All",
+      "trade_type": "Imports",
+      "error": "Either exactly one TypeOfService must be requested"
+    },
+    {
+      "indicator": "OtherBusinessServices",
+      "partner": "All",
+      "trade_type": "Exports",
+      "error": "Either exactly one TypeOfService must be requested"
+    },
+    {
+      "indicator": "OtherBusinessServices",
+      "partner": "All",
+      "trade_type": "Imports",
+      "error": "Either exactly one TypeOfService must be requested"
+    },
+    {
+      "indicator": "GovernmentServices",
+      "partner": "All",
+      "trade_type": "Exports",
+      "error": "Either exactly one TypeOfService must be requested"
+    },
+    {
+      "indicator": "GovernmentServices",
+      "partner": "All",
+      "trade_type": "Imports",
+      "error": "Either exactly one TypeOfService must be requested"
+    }
+  ]
+}

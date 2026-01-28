@@ -1,0 +1,1446 @@
+{
+  "source": "FRED API (Federal Reserve Economic Data)",
+  "original_source": "Bureau of Economic Analysis (BEA)",
+  "download_date": "2026-01-28T05:35:46.943009",
+  "total_files": 28,
+  "total_requests": 28,
+  "total_errors": 180,
+  "files": [
+    {
+      "state": "Florida",
+      "state_code": "FL",
+      "measure": "Nominal Gross State Product",
+      "series_id": "FLNGSP",
+      "records": 28,
+      "file": "bea_data/regional/states/FL/NGSP.parquet",
+      "start_date": "1997-01-01 00:00:00",
+      "end_date": "2024-01-01 00:00:00"
+    },
+    {
+      "state": "Florida",
+      "state_code": "FL",
+      "measure": "Real Gross State Product",
+      "series_id": "FLRGSP",
+      "records": 28,
+      "file": "bea_data/regional/states/FL/RGSP.parquet",
+      "start_date": "1997-01-01 00:00:00",
+      "end_date": "2024-01-01 00:00:00"
+    },
+    {
+      "state": "Georgia",
+      "state_code": "GA",
+      "measure": "Nominal Gross State Product",
+      "series_id": "GANGSP",
+      "records": 28,
+      "file": "bea_data/regional/states/GA/NGSP.parquet",
+      "start_date": "1997-01-01 00:00:00",
+      "end_date": "2024-01-01 00:00:00"
+    },
+    {
+      "state": "Georgia",
+      "state_code": "GA",
+      "measure": "Real Gross State Product",
+      "series_id": "GARGSP",
+      "records": 28,
+      "file": "bea_data/regional/states/GA/RGSP.parquet",
+      "start_date": "1997-01-01 00:00:00",
+      "end_date": "2024-01-01 00:00:00"
+    },
+    {
+      "state": "Hawaii",
+      "state_code": "HI",
+      "measure": "Nominal Gross State Product",
+      "series_id": "HINGSP",
+      "records": 28,
+      "file": "bea_data/regional/states/HI/NGSP.parquet",
+      "start_date": "1997-01-01 00:00:00",
+      "end_date": "2024-01-01 00:00:00"
+    },
+    {
+      "state": "Hawaii",
+      "state_code": "HI",
+      "measure": "Real Gross State Product",
+      "series_id": "HIRGSP",
+      "records": 28,
+      "file": "bea_data/regional/states/HI/RGSP.parquet",
+      "start_date": "1997-01-01 00:00:00",
+      "end_date": "2024-01-01 00:00:00"
+    },
+    {
+      "state": "Idaho",
+      "state_code": "ID",
+      "measure": "Nominal Gross State Product",
+      "series_id": "IDNGSP",
+      "records": 28,
+      "file": "bea_data/regional/states/ID/NGSP.parquet",
+      "start_date": "1997-01-01 00:00:00",
+      "end_date": "2024-01-01 00:00:00"
+    },
+    {
+      "state": "Idaho",
+      "state_code": "ID",
+      "measure": "Real Gross State Product",
+      "series_id": "IDRGSP",
+      "records": 28,
+      "file": "bea_data/regional/states/ID/RGSP.parquet",
+      "start_date": "1997-01-01 00:00:00",
+      "end_date": "2024-01-01 00:00:00"
+    },
+    {
+      "state": "Illinois",
+      "state_code": "IL",
+      "measure": "Nominal Gross State Product",
+      "series_id": "ILNGSP",
+      "records": 28,
+      "file": "bea_data/regional/states/IL/NGSP.parquet",
+      "start_date": "1997-01-01 00:00:00",
+      "end_date": "2024-01-01 00:00:00"
+    },
+    {
+      "state": "Illinois",
+      "state_code": "IL",
+      "measure": "Real Gross State Product",
+      "series_id": "ILRGSP",
+      "records": 28,
+      "file": "bea_data/regional/states/IL/RGSP.parquet",
+      "start_date": "1997-01-01 00:00:00",
+      "end_date": "2024-01-01 00:00:00"
+    },
+    {
+      "state": "Indiana",
+      "state_code": "IN",
+      "measure": "Nominal Gross State Product",
+      "series_id": "INNGSP",
+      "records": 28,
+      "file": "bea_data/regional/states/IN/NGSP.parquet",
+      "start_date": "1997-01-01 00:00:00",
+      "end_date": "2024-01-01 00:00:00"
+    },
+    {
+      "state": "Indiana",
+      "state_code": "IN",
+      "measure": "Real Gross State Product",
+      "series_id": "INRGSP",
+      "records": 28,
+      "file": "bea_data/regional/states/IN/RGSP.parquet",
+      "start_date": "1997-01-01 00:00:00",
+      "end_date": "2024-01-01 00:00:00"
+    },
+    {
+      "state": "Iowa",
+      "state_code": "IA",
+      "measure": "Nominal Gross State Product",
+      "series_id": "IANGSP",
+      "records": 28,
+      "file": "bea_data/regional/states/IA/NGSP.parquet",
+      "start_date": "1997-01-01 00:00:00",
+      "end_date": "2024-01-01 00:00:00"
+    },
+    {
+      "state": "Iowa",
+      "state_code": "IA",
+      "measure": "Real Gross State Product",
+      "series_id": "IARGSP",
+      "records": 28,
+      "file": "bea_data/regional/states/IA/RGSP.parquet",
+      "start_date": "1997-01-01 00:00:00",
+      "end_date": "2024-01-01 00:00:00"
+    },
+    {
+      "state": "Kansas",
+      "state_code": "KS",
+      "measure": "Nominal Gross State Product",
+      "series_id": "KSNGSP",
+      "records": 28,
+      "file": "bea_data/regional/states/KS/NGSP.parquet",
+      "start_date": "1997-01-01 00:00:00",
+      "end_date": "2024-01-01 00:00:00"
+    },
+    {
+      "state": "Kansas",
+      "state_code": "KS",
+      "measure": "Real Gross State Product",
+      "series_id": "KSRGSP",
+      "records": 28,
+      "file": "bea_data/regional/states/KS/RGSP.parquet",
+      "start_date": "1997-01-01 00:00:00",
+      "end_date": "2024-01-01 00:00:00"
+    },
+    {
+      "state": "Kentucky",
+      "state_code": "KY",
+      "measure": "Nominal Gross State Product",
+      "series_id": "KYNGSP",
+      "records": 28,
+      "file": "bea_data/regional/states/KY/NGSP.parquet",
+      "start_date": "1997-01-01 00:00:00",
+      "end_date": "2024-01-01 00:00:00"
+    },
+    {
+      "state": "Kentucky",
+      "state_code": "KY",
+      "measure": "Real Gross State Product",
+      "series_id": "KYRGSP",
+      "records": 28,
+      "file": "bea_data/regional/states/KY/RGSP.parquet",
+      "start_date": "1997-01-01 00:00:00",
+      "end_date": "2024-01-01 00:00:00"
+    },
+    {
+      "state": "Louisiana",
+      "state_code": "LA",
+      "measure": "Nominal Gross State Product",
+      "series_id": "LANGSP",
+      "records": 28,
+      "file": "bea_data/regional/states/LA/NGSP.parquet",
+      "start_date": "1997-01-01 00:00:00",
+      "end_date": "2024-01-01 00:00:00"
+    },
+    {
+      "state": "Louisiana",
+      "state_code": "LA",
+      "measure": "Real Gross State Product",
+      "series_id": "LARGSP",
+      "records": 28,
+      "file": "bea_data/regional/states/LA/RGSP.parquet",
+      "start_date": "1997-01-01 00:00:00",
+      "end_date": "2024-01-01 00:00:00"
+    },
+    {
+      "state": "Maine",
+      "state_code": "ME",
+      "measure": "Nominal Gross State Product",
+      "series_id": "MENGSP",
+      "records": 28,
+      "file": "bea_data/regional/states/ME/NGSP.parquet",
+      "start_date": "1997-01-01 00:00:00",
+      "end_date": "2024-01-01 00:00:00"
+    },
+    {
+      "state": "Maine",
+      "state_code": "ME",
+      "measure": "Real Gross State Product",
+      "series_id": "MERGSP",
+      "records": 28,
+      "file": "bea_data/regional/states/ME/RGSP.parquet",
+      "start_date": "1997-01-01 00:00:00",
+      "end_date": "2024-01-01 00:00:00"
+    },
+    {
+      "state": "Maryland",
+      "state_code": "MD",
+      "measure": "Nominal Gross State Product",
+      "series_id": "MDNGSP",
+      "records": 28,
+      "file": "bea_data/regional/states/MD/NGSP.parquet",
+      "start_date": "1997-01-01 00:00:00",
+      "end_date": "2024-01-01 00:00:00"
+    },
+    {
+      "state": "Maryland",
+      "state_code": "MD",
+      "measure": "Real Gross State Product",
+      "series_id": "MDRGSP",
+      "records": 28,
+      "file": "bea_data/regional/states/MD/RGSP.parquet",
+      "start_date": "1997-01-01 00:00:00",
+      "end_date": "2024-01-01 00:00:00"
+    },
+    {
+      "state": "Massachusetts",
+      "state_code": "MA",
+      "measure": "Nominal Gross State Product",
+      "series_id": "MANGSP",
+      "records": 28,
+      "file": "bea_data/regional/states/MA/NGSP.parquet",
+      "start_date": "1997-01-01 00:00:00",
+      "end_date": "2024-01-01 00:00:00"
+    },
+    {
+      "state": "Massachusetts",
+      "state_code": "MA",
+      "measure": "Real Gross State Product",
+      "series_id": "MARGSP",
+      "records": 28,
+      "file": "bea_data/regional/states/MA/RGSP.parquet",
+      "start_date": "1997-01-01 00:00:00",
+      "end_date": "2024-01-01 00:00:00"
+    },
+    {
+      "state": "Michigan",
+      "state_code": "MI",
+      "measure": "Nominal Gross State Product",
+      "series_id": "MINGSP",
+      "records": 28,
+      "file": "bea_data/regional/states/MI/NGSP.parquet",
+      "start_date": "1997-01-01 00:00:00",
+      "end_date": "2024-01-01 00:00:00"
+    },
+    {
+      "state": "Michigan",
+      "state_code": "MI",
+      "measure": "Real Gross State Product",
+      "series_id": "MIRGSP",
+      "records": 28,
+      "file": "bea_data/regional/states/MI/RGSP.parquet",
+      "start_date": "1997-01-01 00:00:00",
+      "end_date": "2024-01-01 00:00:00"
+    }
+  ],
+  "errors": [
+    {
+      "series_id": "ALNGSP",
+      "state": "Alabama",
+      "measure": "Nominal Gross State Product",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "ALRGSP",
+      "state": "Alabama",
+      "measure": "Real Gross State Product",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "ALPCRGDP",
+      "state": "Alabama",
+      "measure": "Real Per Capita GDP",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "ALPI",
+      "state": "Alabama",
+      "measure": "Personal Income",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "AKNGSP",
+      "state": "Alaska",
+      "measure": "Nominal Gross State Product",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "AKRGSP",
+      "state": "Alaska",
+      "measure": "Real Gross State Product",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "AKPCRGDP",
+      "state": "Alaska",
+      "measure": "Real Per Capita GDP",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "AKPI",
+      "state": "Alaska",
+      "measure": "Personal Income",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "AZNGSP",
+      "state": "Arizona",
+      "measure": "Nominal Gross State Product",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "AZRGSP",
+      "state": "Arizona",
+      "measure": "Real Gross State Product",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "AZPCRGDP",
+      "state": "Arizona",
+      "measure": "Real Per Capita GDP",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "AZPI",
+      "state": "Arizona",
+      "measure": "Personal Income",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "ARNGSP",
+      "state": "Arkansas",
+      "measure": "Nominal Gross State Product",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "ARRGSP",
+      "state": "Arkansas",
+      "measure": "Real Gross State Product",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "ARPCRGDP",
+      "state": "Arkansas",
+      "measure": "Real Per Capita GDP",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "ARPI",
+      "state": "Arkansas",
+      "measure": "Personal Income",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "CANGSP",
+      "state": "California",
+      "measure": "Nominal Gross State Product",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "CARGSP",
+      "state": "California",
+      "measure": "Real Gross State Product",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "CAPCRGDP",
+      "state": "California",
+      "measure": "Real Per Capita GDP",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "CAPI",
+      "state": "California",
+      "measure": "Personal Income",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "CONGSP",
+      "state": "Colorado",
+      "measure": "Nominal Gross State Product",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "CORGSP",
+      "state": "Colorado",
+      "measure": "Real Gross State Product",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "COPCRGDP",
+      "state": "Colorado",
+      "measure": "Real Per Capita GDP",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "COPI",
+      "state": "Colorado",
+      "measure": "Personal Income",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "CTNGSP",
+      "state": "Connecticut",
+      "measure": "Nominal Gross State Product",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "CTRGSP",
+      "state": "Connecticut",
+      "measure": "Real Gross State Product",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "CTPCRGDP",
+      "state": "Connecticut",
+      "measure": "Real Per Capita GDP",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "CTPI",
+      "state": "Connecticut",
+      "measure": "Personal Income",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "DENGSP",
+      "state": "Delaware",
+      "measure": "Nominal Gross State Product",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "DERGSP",
+      "state": "Delaware",
+      "measure": "Real Gross State Product",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "DEPCRGDP",
+      "state": "Delaware",
+      "measure": "Real Per Capita GDP",
+      "error": "Bad Request.  The series does not exist."
+    },
+    {
+      "series_id": "DEPI",
+      "state": "Delaware",
+      "measure": "Personal Income",
+      "error": "Bad Request.  The series does not exist."
+    },
+    {
+      "series_id": "FLPCRGDP",
+      "state": "Florida",
+      "measure": "Real Per Capita GDP",
+      "error": "Bad Request.  The series does not exist."
+    },
+    {
+      "series_id": "FLPI",
+      "state": "Florida",
+      "measure": "Personal Income",
+      "error": "Bad Request.  The series does not exist."
+    },
+    {
+      "series_id": "GAPCRGDP",
+      "state": "Georgia",
+      "measure": "Real Per Capita GDP",
+      "error": "Bad Request.  The series does not exist."
+    },
+    {
+      "series_id": "GAPI",
+      "state": "Georgia",
+      "measure": "Personal Income",
+      "error": "Bad Request.  The series does not exist."
+    },
+    {
+      "series_id": "HIPCRGDP",
+      "state": "Hawaii",
+      "measure": "Real Per Capita GDP",
+      "error": "Bad Request.  The series does not exist."
+    },
+    {
+      "series_id": "HIPI",
+      "state": "Hawaii",
+      "measure": "Personal Income",
+      "error": "Bad Request.  The series does not exist."
+    },
+    {
+      "series_id": "IDPCRGDP",
+      "state": "Idaho",
+      "measure": "Real Per Capita GDP",
+      "error": "Bad Request.  The series does not exist."
+    },
+    {
+      "series_id": "IDPI",
+      "state": "Idaho",
+      "measure": "Personal Income",
+      "error": "Bad Request.  The series does not exist."
+    },
+    {
+      "series_id": "ILPCRGDP",
+      "state": "Illinois",
+      "measure": "Real Per Capita GDP",
+      "error": "Bad Request.  The series does not exist."
+    },
+    {
+      "series_id": "ILPI",
+      "state": "Illinois",
+      "measure": "Personal Income",
+      "error": "Bad Request.  The series does not exist."
+    },
+    {
+      "series_id": "INPCRGDP",
+      "state": "Indiana",
+      "measure": "Real Per Capita GDP",
+      "error": "Bad Request.  The series does not exist."
+    },
+    {
+      "series_id": "INPI",
+      "state": "Indiana",
+      "measure": "Personal Income",
+      "error": "Bad Request.  The series does not exist."
+    },
+    {
+      "series_id": "IAPCRGDP",
+      "state": "Iowa",
+      "measure": "Real Per Capita GDP",
+      "error": "Bad Request.  The series does not exist."
+    },
+    {
+      "series_id": "IAPI",
+      "state": "Iowa",
+      "measure": "Personal Income",
+      "error": "Bad Request.  The series does not exist."
+    },
+    {
+      "series_id": "KSPCRGDP",
+      "state": "Kansas",
+      "measure": "Real Per Capita GDP",
+      "error": "Bad Request.  The series does not exist."
+    },
+    {
+      "series_id": "KSPI",
+      "state": "Kansas",
+      "measure": "Personal Income",
+      "error": "Bad Request.  The series does not exist."
+    },
+    {
+      "series_id": "KYPCRGDP",
+      "state": "Kentucky",
+      "measure": "Real Per Capita GDP",
+      "error": "Bad Request.  The series does not exist."
+    },
+    {
+      "series_id": "KYPI",
+      "state": "Kentucky",
+      "measure": "Personal Income",
+      "error": "Bad Request.  The series does not exist."
+    },
+    {
+      "series_id": "LAPCRGDP",
+      "state": "Louisiana",
+      "measure": "Real Per Capita GDP",
+      "error": "Bad Request.  The series does not exist."
+    },
+    {
+      "series_id": "LAPI",
+      "state": "Louisiana",
+      "measure": "Personal Income",
+      "error": "Bad Request.  The series does not exist."
+    },
+    {
+      "series_id": "MEPCRGDP",
+      "state": "Maine",
+      "measure": "Real Per Capita GDP",
+      "error": "Bad Request.  The series does not exist."
+    },
+    {
+      "series_id": "MEPI",
+      "state": "Maine",
+      "measure": "Personal Income",
+      "error": "Bad Request.  The series does not exist."
+    },
+    {
+      "series_id": "MDPCRGDP",
+      "state": "Maryland",
+      "measure": "Real Per Capita GDP",
+      "error": "Bad Request.  The series does not exist."
+    },
+    {
+      "series_id": "MDPI",
+      "state": "Maryland",
+      "measure": "Personal Income",
+      "error": "Bad Request.  The series does not exist."
+    },
+    {
+      "series_id": "MAPCRGDP",
+      "state": "Massachusetts",
+      "measure": "Real Per Capita GDP",
+      "error": "Bad Request.  The series does not exist."
+    },
+    {
+      "series_id": "MAPI",
+      "state": "Massachusetts",
+      "measure": "Personal Income",
+      "error": "Bad Request.  The series does not exist."
+    },
+    {
+      "series_id": "MIPCRGDP",
+      "state": "Michigan",
+      "measure": "Real Per Capita GDP",
+      "error": "Bad Request.  The series does not exist."
+    },
+    {
+      "series_id": "MIPI",
+      "state": "Michigan",
+      "measure": "Personal Income",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "MNNGSP",
+      "state": "Minnesota",
+      "measure": "Nominal Gross State Product",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "MNRGSP",
+      "state": "Minnesota",
+      "measure": "Real Gross State Product",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "MNPCRGDP",
+      "state": "Minnesota",
+      "measure": "Real Per Capita GDP",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "MNPI",
+      "state": "Minnesota",
+      "measure": "Personal Income",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "MSNGSP",
+      "state": "Mississippi",
+      "measure": "Nominal Gross State Product",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "MSRGSP",
+      "state": "Mississippi",
+      "measure": "Real Gross State Product",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "MSPCRGDP",
+      "state": "Mississippi",
+      "measure": "Real Per Capita GDP",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "MSPI",
+      "state": "Mississippi",
+      "measure": "Personal Income",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "MONGSP",
+      "state": "Missouri",
+      "measure": "Nominal Gross State Product",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "MORGSP",
+      "state": "Missouri",
+      "measure": "Real Gross State Product",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "MOPCRGDP",
+      "state": "Missouri",
+      "measure": "Real Per Capita GDP",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "MOPI",
+      "state": "Missouri",
+      "measure": "Personal Income",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "MTNGSP",
+      "state": "Montana",
+      "measure": "Nominal Gross State Product",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "MTRGSP",
+      "state": "Montana",
+      "measure": "Real Gross State Product",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "MTPCRGDP",
+      "state": "Montana",
+      "measure": "Real Per Capita GDP",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "MTPI",
+      "state": "Montana",
+      "measure": "Personal Income",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "NENGSP",
+      "state": "Nebraska",
+      "measure": "Nominal Gross State Product",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "NERGSP",
+      "state": "Nebraska",
+      "measure": "Real Gross State Product",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "NEPCRGDP",
+      "state": "Nebraska",
+      "measure": "Real Per Capita GDP",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "NEPI",
+      "state": "Nebraska",
+      "measure": "Personal Income",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "NVNGSP",
+      "state": "Nevada",
+      "measure": "Nominal Gross State Product",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "NVRGSP",
+      "state": "Nevada",
+      "measure": "Real Gross State Product",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "NVPCRGDP",
+      "state": "Nevada",
+      "measure": "Real Per Capita GDP",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "NVPI",
+      "state": "Nevada",
+      "measure": "Personal Income",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "NHNGSP",
+      "state": "New Hampshire",
+      "measure": "Nominal Gross State Product",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "NHRGSP",
+      "state": "New Hampshire",
+      "measure": "Real Gross State Product",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "NHPCRGDP",
+      "state": "New Hampshire",
+      "measure": "Real Per Capita GDP",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "NHPI",
+      "state": "New Hampshire",
+      "measure": "Personal Income",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "NJNGSP",
+      "state": "New Jersey",
+      "measure": "Nominal Gross State Product",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "NJRGSP",
+      "state": "New Jersey",
+      "measure": "Real Gross State Product",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "NJPCRGDP",
+      "state": "New Jersey",
+      "measure": "Real Per Capita GDP",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "NJPI",
+      "state": "New Jersey",
+      "measure": "Personal Income",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "NMNGSP",
+      "state": "New Mexico",
+      "measure": "Nominal Gross State Product",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "NMRGSP",
+      "state": "New Mexico",
+      "measure": "Real Gross State Product",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "NMPCRGDP",
+      "state": "New Mexico",
+      "measure": "Real Per Capita GDP",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "NMPI",
+      "state": "New Mexico",
+      "measure": "Personal Income",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "NYNGSP",
+      "state": "New York",
+      "measure": "Nominal Gross State Product",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "NYRGSP",
+      "state": "New York",
+      "measure": "Real Gross State Product",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "NYPCRGDP",
+      "state": "New York",
+      "measure": "Real Per Capita GDP",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "NYPI",
+      "state": "New York",
+      "measure": "Personal Income",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "NCNGSP",
+      "state": "North Carolina",
+      "measure": "Nominal Gross State Product",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "NCRGSP",
+      "state": "North Carolina",
+      "measure": "Real Gross State Product",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "NCPCRGDP",
+      "state": "North Carolina",
+      "measure": "Real Per Capita GDP",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "NCPI",
+      "state": "North Carolina",
+      "measure": "Personal Income",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "NDNGSP",
+      "state": "North Dakota",
+      "measure": "Nominal Gross State Product",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "NDRGSP",
+      "state": "North Dakota",
+      "measure": "Real Gross State Product",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "NDPCRGDP",
+      "state": "North Dakota",
+      "measure": "Real Per Capita GDP",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "NDPI",
+      "state": "North Dakota",
+      "measure": "Personal Income",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "OHNGSP",
+      "state": "Ohio",
+      "measure": "Nominal Gross State Product",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "OHRGSP",
+      "state": "Ohio",
+      "measure": "Real Gross State Product",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "OHPCRGDP",
+      "state": "Ohio",
+      "measure": "Real Per Capita GDP",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "OHPI",
+      "state": "Ohio",
+      "measure": "Personal Income",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "OKNGSP",
+      "state": "Oklahoma",
+      "measure": "Nominal Gross State Product",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "OKRGSP",
+      "state": "Oklahoma",
+      "measure": "Real Gross State Product",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "OKPCRGDP",
+      "state": "Oklahoma",
+      "measure": "Real Per Capita GDP",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "OKPI",
+      "state": "Oklahoma",
+      "measure": "Personal Income",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "ORNGSP",
+      "state": "Oregon",
+      "measure": "Nominal Gross State Product",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "ORRGSP",
+      "state": "Oregon",
+      "measure": "Real Gross State Product",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "ORPCRGDP",
+      "state": "Oregon",
+      "measure": "Real Per Capita GDP",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "ORPI",
+      "state": "Oregon",
+      "measure": "Personal Income",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "PANGSP",
+      "state": "Pennsylvania",
+      "measure": "Nominal Gross State Product",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "PARGSP",
+      "state": "Pennsylvania",
+      "measure": "Real Gross State Product",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "PAPCRGDP",
+      "state": "Pennsylvania",
+      "measure": "Real Per Capita GDP",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "PAPI",
+      "state": "Pennsylvania",
+      "measure": "Personal Income",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "RINGSP",
+      "state": "Rhode Island",
+      "measure": "Nominal Gross State Product",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "RIRGSP",
+      "state": "Rhode Island",
+      "measure": "Real Gross State Product",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "RIPCRGDP",
+      "state": "Rhode Island",
+      "measure": "Real Per Capita GDP",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "RIPI",
+      "state": "Rhode Island",
+      "measure": "Personal Income",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "SCNGSP",
+      "state": "South Carolina",
+      "measure": "Nominal Gross State Product",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "SCRGSP",
+      "state": "South Carolina",
+      "measure": "Real Gross State Product",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "SCPCRGDP",
+      "state": "South Carolina",
+      "measure": "Real Per Capita GDP",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "SCPI",
+      "state": "South Carolina",
+      "measure": "Personal Income",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "SDNGSP",
+      "state": "South Dakota",
+      "measure": "Nominal Gross State Product",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "SDRGSP",
+      "state": "South Dakota",
+      "measure": "Real Gross State Product",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "SDPCRGDP",
+      "state": "South Dakota",
+      "measure": "Real Per Capita GDP",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "SDPI",
+      "state": "South Dakota",
+      "measure": "Personal Income",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "TNNGSP",
+      "state": "Tennessee",
+      "measure": "Nominal Gross State Product",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "TNRGSP",
+      "state": "Tennessee",
+      "measure": "Real Gross State Product",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "TNPCRGDP",
+      "state": "Tennessee",
+      "measure": "Real Per Capita GDP",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "TNPI",
+      "state": "Tennessee",
+      "measure": "Personal Income",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "TXNGSP",
+      "state": "Texas",
+      "measure": "Nominal Gross State Product",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "TXRGSP",
+      "state": "Texas",
+      "measure": "Real Gross State Product",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "TXPCRGDP",
+      "state": "Texas",
+      "measure": "Real Per Capita GDP",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "TXPI",
+      "state": "Texas",
+      "measure": "Personal Income",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "UTNGSP",
+      "state": "Utah",
+      "measure": "Nominal Gross State Product",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "UTRGSP",
+      "state": "Utah",
+      "measure": "Real Gross State Product",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "UTPCRGDP",
+      "state": "Utah",
+      "measure": "Real Per Capita GDP",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "UTPI",
+      "state": "Utah",
+      "measure": "Personal Income",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "VTNGSP",
+      "state": "Vermont",
+      "measure": "Nominal Gross State Product",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "VTRGSP",
+      "state": "Vermont",
+      "measure": "Real Gross State Product",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "VTPCRGDP",
+      "state": "Vermont",
+      "measure": "Real Per Capita GDP",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "VTPI",
+      "state": "Vermont",
+      "measure": "Personal Income",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "VANGSP",
+      "state": "Virginia",
+      "measure": "Nominal Gross State Product",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "VARGSP",
+      "state": "Virginia",
+      "measure": "Real Gross State Product",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "VAPCRGDP",
+      "state": "Virginia",
+      "measure": "Real Per Capita GDP",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "VAPI",
+      "state": "Virginia",
+      "measure": "Personal Income",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "WANGSP",
+      "state": "Washington",
+      "measure": "Nominal Gross State Product",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "WARGSP",
+      "state": "Washington",
+      "measure": "Real Gross State Product",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "WAPCRGDP",
+      "state": "Washington",
+      "measure": "Real Per Capita GDP",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "WAPI",
+      "state": "Washington",
+      "measure": "Personal Income",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "WVNGSP",
+      "state": "West Virginia",
+      "measure": "Nominal Gross State Product",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "WVRGSP",
+      "state": "West Virginia",
+      "measure": "Real Gross State Product",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "WVPCRGDP",
+      "state": "West Virginia",
+      "measure": "Real Per Capita GDP",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "WVPI",
+      "state": "West Virginia",
+      "measure": "Personal Income",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "WINGSP",
+      "state": "Wisconsin",
+      "measure": "Nominal Gross State Product",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "WIRGSP",
+      "state": "Wisconsin",
+      "measure": "Real Gross State Product",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "WIPCRGDP",
+      "state": "Wisconsin",
+      "measure": "Real Per Capita GDP",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "WIPI",
+      "state": "Wisconsin",
+      "measure": "Personal Income",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "WYNGSP",
+      "state": "Wyoming",
+      "measure": "Nominal Gross State Product",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "WYRGSP",
+      "state": "Wyoming",
+      "measure": "Real Gross State Product",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "WYPCRGDP",
+      "state": "Wyoming",
+      "measure": "Real Per Capita GDP",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "WYPI",
+      "state": "Wyoming",
+      "measure": "Personal Income",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "DCNGSP",
+      "state": "District of Columbia",
+      "measure": "Nominal Gross State Product",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "DCRGSP",
+      "state": "District of Columbia",
+      "measure": "Real Gross State Product",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "DCPCRGDP",
+      "state": "District of Columbia",
+      "measure": "Real Per Capita GDP",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "DCPI",
+      "state": "District of Columbia",
+      "measure": "Personal Income",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "GDP",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "GDPC1",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "A939RX0Q048SBEA",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "PI",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    }
+  ],
+  "by_state": {
+    "FL": {
+      "name": "Florida",
+      "files": 2,
+      "records": 56
+    },
+    "GA": {
+      "name": "Georgia",
+      "files": 2,
+      "records": 56
+    },
+    "HI": {
+      "name": "Hawaii",
+      "files": 2,
+      "records": 56
+    },
+    "ID": {
+      "name": "Idaho",
+      "files": 2,
+      "records": 56
+    },
+    "IL": {
+      "name": "Illinois",
+      "files": 2,
+      "records": 56
+    },
+    "IN": {
+      "name": "Indiana",
+      "files": 2,
+      "records": 56
+    },
+    "IA": {
+      "name": "Iowa",
+      "files": 2,
+      "records": 56
+    },
+    "KS": {
+      "name": "Kansas",
+      "files": 2,
+      "records": 56
+    },
+    "KY": {
+      "name": "Kentucky",
+      "files": 2,
+      "records": 56
+    },
+    "LA": {
+      "name": "Louisiana",
+      "files": 2,
+      "records": 56
+    },
+    "ME": {
+      "name": "Maine",
+      "files": 2,
+      "records": 56
+    },
+    "MD": {
+      "name": "Maryland",
+      "files": 2,
+      "records": 56
+    },
+    "MA": {
+      "name": "Massachusetts",
+      "files": 2,
+      "records": 56
+    },
+    "MI": {
+      "name": "Michigan",
+      "files": 2,
+      "records": 56
+    }
+  },
+  "by_measure": {
+    "Nominal Gross State Product": {
+      "files": 14,
+      "records": 392
+    },
+    "Real Gross State Product": {
+      "files": 14,
+      "records": 392
+    }
+  }
+}

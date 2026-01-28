@@ -1,0 +1,247 @@
+{
+  "phase": "1-fixed",
+  "completion_date": "2026-01-28T01:33:28.842927",
+  "total_files": 38,
+  "total_requests": 953,
+  "files": [
+    {
+      "phase": "1-fixed",
+      "dataset": "GDPbyIndustry",
+      "file": "table_1_all_years_A.parquet",
+      "records": 2800
+    },
+    {
+      "phase": "1-fixed",
+      "dataset": "GDPbyIndustry",
+      "file": "table_1_all_years_Q.parquet",
+      "records": 7920
+    },
+    {
+      "phase": "1-fixed",
+      "dataset": "GDPbyIndustry",
+      "file": "table_5_all_years_A.parquet",
+      "records": 2800
+    },
+    {
+      "phase": "1-fixed",
+      "dataset": "GDPbyIndustry",
+      "file": "table_5_all_years_Q.parquet",
+      "records": 7920
+    },
+    {
+      "phase": "1-fixed",
+      "dataset": "GDPbyIndustry",
+      "file": "table_10_all_years_A.parquet",
+      "records": 2828
+    },
+    {
+      "phase": "1-fixed",
+      "dataset": "GDPbyIndustry",
+      "file": "table_10_all_years_Q.parquet",
+      "records": 8000
+    },
+    {
+      "phase": "1-fixed",
+      "dataset": "GDPbyIndustry",
+      "file": "table_13_all_years_A.parquet",
+      "records": 2700
+    },
+    {
+      "phase": "1-fixed",
+      "dataset": "GDPbyIndustry",
+      "file": "table_13_all_years_Q.parquet",
+      "records": 7821
+    },
+    {
+      "phase": "1-fixed",
+      "dataset": "FixedAssets",
+      "file": "FAAt101_2000_2024.parquet",
+      "records": 600
+    },
+    {
+      "phase": "1-fixed",
+      "dataset": "FixedAssets",
+      "file": "FAAt102_2000_2024.parquet",
+      "records": 600
+    },
+    {
+      "phase": "1-fixed",
+      "dataset": "FixedAssets",
+      "file": "FAAt103_2000_2024.parquet",
+      "records": 600
+    },
+    {
+      "phase": "1-fixed",
+      "dataset": "FixedAssets",
+      "file": "FAAt104_2000_2024.parquet",
+      "records": 600
+    },
+    {
+      "phase": "1-fixed",
+      "dataset": "FixedAssets",
+      "file": "FAAt105_2000_2024.parquet",
+      "records": 600
+    },
+    {
+      "phase": "1-fixed",
+      "dataset": "FixedAssets",
+      "file": "FAAt106_2000_2024.parquet",
+      "records": 600
+    },
+    {
+      "phase": "1-fixed",
+      "dataset": "FixedAssets",
+      "file": "FAAt107_2000_2024.parquet",
+      "records": 550
+    },
+    {
+      "phase": "1-fixed",
+      "dataset": "FixedAssets",
+      "file": "FAAt108_2000_2024.parquet",
+      "records": 150
+    },
+    {
+      "phase": "1-fixed",
+      "dataset": "FixedAssets",
+      "file": "FAAt109_2000_2024.parquet",
+      "records": 600
+    },
+    {
+      "phase": "1-fixed",
+      "dataset": "FixedAssets",
+      "file": "FAAt201_2000_2024.parquet",
+      "records": 2575
+    },
+    {
+      "phase": "1-fixed",
+      "dataset": "FixedAssets",
+      "file": "FAAt202_2000_2024.parquet",
+      "records": 2575
+    },
+    {
+      "phase": "1-fixed",
+      "dataset": "FixedAssets",
+      "file": "FAAt203_2000_2024.parquet",
+      "records": 2575
+    },
+    {
+      "phase": "1-fixed",
+      "dataset": "FixedAssets",
+      "file": "FAAt204_2000_2024.parquet",
+      "records": 2575
+    },
+    {
+      "phase": "1-fixed",
+      "dataset": "FixedAssets",
+      "file": "FAAt205_2000_2024.parquet",
+      "records": 2575
+    },
+    {
+      "phase": "1-fixed",
+      "dataset": "FixedAssets",
+      "file": "FAAt206_2000_2024.parquet",
+      "records": 2575
+    },
+    {
+      "phase": "1-fixed",
+      "dataset": "FixedAssets",
+      "file": "FAAt207_2000_2024.parquet",
+      "records": 2575
+    },
+    {
+      "phase": "1-fixed",
+      "dataset": "FixedAssets",
+      "file": "FAAt208_2000_2024.parquet",
+      "records": 2575
+    },
+    {
+      "phase": "1-fixed",
+      "dataset": "FixedAssets",
+      "file": "FAAt209_2000_2024.parquet",
+      "records": 2550
+    },
+    {
+      "phase": "1-fixed",
+      "dataset": "FixedAssets",
+      "file": "FAAt210_2000_2024.parquet",
+      "records": 2550
+    },
+    {
+      "phase": "1-fixed",
+      "dataset": "FixedAssets",
+      "file": "FAAt301E_2000_2024.parquet",
+      "records": 2400
+    },
+    {
+      "phase": "1-fixed",
+      "dataset": "FixedAssets",
+      "file": "FAAt301ESI_2000_2024.parquet",
+      "records": 2400
+    },
+    {
+      "phase": "1-fixed",
+      "dataset": "FixedAssets",
+      "file": "FAAt301I_2000_2024.parquet",
+      "records": 2400
+    },
+    {
+      "phase": "1-fixed",
+      "dataset": "FixedAssets",
+      "file": "FAAt301S_2000_2024.parquet",
+      "records": 2400
+    },
+    {
+      "phase": "1-fixed",
+      "dataset": "FixedAssets",
+      "file": "FAAt302E_2000_2024.parquet",
+      "records": 2400
+    },
+    {
+      "phase": "1-fixed",
+      "dataset": "FixedAssets",
+      "file": "FAAt302ESI_2000_2024.parquet",
+      "records": 2400
+    },
+    {
+      "phase": "1-fixed",
+      "dataset": "FixedAssets",
+      "file": "FAAt302I_2000_2024.parquet",
+      "records": 2400
+    },
+    {
+      "phase": "1-fixed",
+      "dataset": "FixedAssets",
+      "file": "FAAt302S_2000_2024.parquet",
+      "records": 2400
+    },
+    {
+      "phase": "1-fixed",
+      "dataset": "FixedAssets",
+      "file": "FAAt303E_2000_2024.parquet",
+      "records": 2400
+    },
+    {
+      "phase": "1-fixed",
+      "dataset": "FixedAssets",
+      "file": "FAAt303ESI_2000_2024.parquet",
+      "records": 2400
+    },
+    {
+      "phase": "1-fixed",
+      "dataset": "FixedAssets",
+      "file": "FAAt303I_2000_2024.parquet",
+      "records": 2400
+    }
+  ],
+  "errors": [],
+  "by_dataset": {
+    "GDPbyIndustry": {
+      "files": 8,
+      "records": 42789
+    },
+    "FixedAssets": {
+      "files": 30,
+      "records": 57000
+    }
+  }
+}

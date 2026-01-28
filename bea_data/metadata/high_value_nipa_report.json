@@ -1,0 +1,81 @@
+{
+  "phase": "high-value-nipa",
+  "date": "2026-01-28T05:59:49.444401",
+  "downloaded": [
+    {
+      "table_id": "T30800",
+      "description": "Government Enterprises Surplus",
+      "frequency": "A",
+      "records": 975,
+      "file": "bea_data/national/nipa/additional/T30800_A.parquet"
+    },
+    {
+      "table_id": "T30901",
+      "description": "Real Gov Consumption % Change",
+      "frequency": "Q",
+      "records": 12293,
+      "file": "bea_data/national/nipa/additional/T30901_Q.parquet"
+    },
+    {
+      "table_id": "T30902",
+      "description": "Contributions to Gov Consumption Change",
+      "frequency": "Q",
+      "records": 12293,
+      "file": "bea_data/national/nipa/additional/T30902_Q.parquet"
+    },
+    {
+      "table_id": "T30903",
+      "description": "Real Gov Consumption Quantity Indexes",
+      "frequency": "Q",
+      "records": 12348,
+      "file": "bea_data/national/nipa/additional/T30903_Q.parquet"
+    },
+    {
+      "table_id": "T30904",
+      "description": "Gov Consumption Price Indexes",
+      "frequency": "Q",
+      "records": 12348,
+      "file": "bea_data/national/nipa/additional/T30904_Q.parquet"
+    },
+    {
+      "table_id": "T30905",
+      "description": "Gov Consumption Expenditures",
+      "frequency": "Q",
+      "records": 12348,
+      "file": "bea_data/national/nipa/additional/T30905_Q.parquet"
+    },
+    {
+      "table_id": "T30906",
+      "description": "Real Gov Consumption Chained Dollars",
+      "frequency": "Q",
+      "records": 3075,
+      "file": "bea_data/national/nipa/additional/T30906_Q.parquet"
+    }
+  ],
+  "errors": [
+    {
+      "table_id": "T50901",
+      "error": "No data returned"
+    },
+    {
+      "table_id": "T50902",
+      "error": "No data returned"
+    },
+    {
+      "table_id": "T50903",
+      "error": "No data returned"
+    },
+    {
+      "table_id": "T50904",
+      "error": "No data returned"
+    },
+    {
+      "table_id": "T50905",
+      "error": "No data returned"
+    },
+    {
+      "table_id": "T50906",
+      "error": "No data returned"
+    }
+  ]
+}

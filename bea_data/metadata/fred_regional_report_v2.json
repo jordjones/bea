@@ -1,0 +1,959 @@
+{
+  "source": "FRED API (Federal Reserve Economic Data)",
+  "original_source": "Bureau of Economic Analysis (BEA)",
+  "download_date": "2026-01-28T05:40:23.799927",
+  "total_files": 73,
+  "total_requests": 73,
+  "total_errors": 3,
+  "files": [
+    {
+      "state": "Alabama",
+      "state_code": "AL",
+      "measure": "Nominal Gross State Product",
+      "series_id": "ALNGSP",
+      "records": 28,
+      "file": "bea_data/regional/states/AL/NGSP.parquet",
+      "start_date": "1997-01-01 00:00:00",
+      "end_date": "2024-01-01 00:00:00"
+    },
+    {
+      "state": "Alabama",
+      "state_code": "AL",
+      "measure": "Real Gross State Product",
+      "series_id": "ALRGSP",
+      "records": 28,
+      "file": "bea_data/regional/states/AL/RGSP.parquet",
+      "start_date": "1997-01-01 00:00:00",
+      "end_date": "2024-01-01 00:00:00"
+    },
+    {
+      "state": "Alaska",
+      "state_code": "AK",
+      "measure": "Nominal Gross State Product",
+      "series_id": "AKNGSP",
+      "records": 28,
+      "file": "bea_data/regional/states/AK/NGSP.parquet",
+      "start_date": "1997-01-01 00:00:00",
+      "end_date": "2024-01-01 00:00:00"
+    },
+    {
+      "state": "Alaska",
+      "state_code": "AK",
+      "measure": "Real Gross State Product",
+      "series_id": "AKRGSP",
+      "records": 28,
+      "file": "bea_data/regional/states/AK/RGSP.parquet",
+      "start_date": "1997-01-01 00:00:00",
+      "end_date": "2024-01-01 00:00:00"
+    },
+    {
+      "state": "Arizona",
+      "state_code": "AZ",
+      "measure": "Nominal Gross State Product",
+      "series_id": "AZNGSP",
+      "records": 28,
+      "file": "bea_data/regional/states/AZ/NGSP.parquet",
+      "start_date": "1997-01-01 00:00:00",
+      "end_date": "2024-01-01 00:00:00"
+    },
+    {
+      "state": "Arizona",
+      "state_code": "AZ",
+      "measure": "Real Gross State Product",
+      "series_id": "AZRGSP",
+      "records": 28,
+      "file": "bea_data/regional/states/AZ/RGSP.parquet",
+      "start_date": "1997-01-01 00:00:00",
+      "end_date": "2024-01-01 00:00:00"
+    },
+    {
+      "state": "Arkansas",
+      "state_code": "AR",
+      "measure": "Nominal Gross State Product",
+      "series_id": "ARNGSP",
+      "records": 28,
+      "file": "bea_data/regional/states/AR/NGSP.parquet",
+      "start_date": "1997-01-01 00:00:00",
+      "end_date": "2024-01-01 00:00:00"
+    },
+    {
+      "state": "Arkansas",
+      "state_code": "AR",
+      "measure": "Real Gross State Product",
+      "series_id": "ARRGSP",
+      "records": 28,
+      "file": "bea_data/regional/states/AR/RGSP.parquet",
+      "start_date": "1997-01-01 00:00:00",
+      "end_date": "2024-01-01 00:00:00"
+    },
+    {
+      "state": "California",
+      "state_code": "CA",
+      "measure": "Nominal Gross State Product",
+      "series_id": "CANGSP",
+      "records": 28,
+      "file": "bea_data/regional/states/CA/NGSP.parquet",
+      "start_date": "1997-01-01 00:00:00",
+      "end_date": "2024-01-01 00:00:00"
+    },
+    {
+      "state": "California",
+      "state_code": "CA",
+      "measure": "Real Gross State Product",
+      "series_id": "CARGSP",
+      "records": 28,
+      "file": "bea_data/regional/states/CA/RGSP.parquet",
+      "start_date": "1997-01-01 00:00:00",
+      "end_date": "2024-01-01 00:00:00"
+    },
+    {
+      "state": "Colorado",
+      "state_code": "CO",
+      "measure": "Nominal Gross State Product",
+      "series_id": "CONGSP",
+      "records": 28,
+      "file": "bea_data/regional/states/CO/NGSP.parquet",
+      "start_date": "1997-01-01 00:00:00",
+      "end_date": "2024-01-01 00:00:00"
+    },
+    {
+      "state": "Colorado",
+      "state_code": "CO",
+      "measure": "Real Gross State Product",
+      "series_id": "CORGSP",
+      "records": 28,
+      "file": "bea_data/regional/states/CO/RGSP.parquet",
+      "start_date": "1997-01-01 00:00:00",
+      "end_date": "2024-01-01 00:00:00"
+    },
+    {
+      "state": "Connecticut",
+      "state_code": "CT",
+      "measure": "Nominal Gross State Product",
+      "series_id": "CTNGSP",
+      "records": 28,
+      "file": "bea_data/regional/states/CT/NGSP.parquet",
+      "start_date": "1997-01-01 00:00:00",
+      "end_date": "2024-01-01 00:00:00"
+    },
+    {
+      "state": "Connecticut",
+      "state_code": "CT",
+      "measure": "Real Gross State Product",
+      "series_id": "CTRGSP",
+      "records": 28,
+      "file": "bea_data/regional/states/CT/RGSP.parquet",
+      "start_date": "1997-01-01 00:00:00",
+      "end_date": "2024-01-01 00:00:00"
+    },
+    {
+      "state": "Delaware",
+      "state_code": "DE",
+      "measure": "Nominal Gross State Product",
+      "series_id": "DENGSP",
+      "records": 28,
+      "file": "bea_data/regional/states/DE/NGSP.parquet",
+      "start_date": "1997-01-01 00:00:00",
+      "end_date": "2024-01-01 00:00:00"
+    },
+    {
+      "state": "Delaware",
+      "state_code": "DE",
+      "measure": "Real Gross State Product",
+      "series_id": "DERGSP",
+      "records": 28,
+      "file": "bea_data/regional/states/DE/RGSP.parquet",
+      "start_date": "1997-01-01 00:00:00",
+      "end_date": "2024-01-01 00:00:00"
+    },
+    {
+      "state": "Minnesota",
+      "state_code": "MN",
+      "measure": "Nominal Gross State Product",
+      "series_id": "MNNGSP",
+      "records": 28,
+      "file": "bea_data/regional/states/MN/NGSP.parquet",
+      "start_date": "1997-01-01 00:00:00",
+      "end_date": "2024-01-01 00:00:00"
+    },
+    {
+      "state": "Minnesota",
+      "state_code": "MN",
+      "measure": "Real Gross State Product",
+      "series_id": "MNRGSP",
+      "records": 28,
+      "file": "bea_data/regional/states/MN/RGSP.parquet",
+      "start_date": "1997-01-01 00:00:00",
+      "end_date": "2024-01-01 00:00:00"
+    },
+    {
+      "state": "Mississippi",
+      "state_code": "MS",
+      "measure": "Nominal Gross State Product",
+      "series_id": "MSNGSP",
+      "records": 28,
+      "file": "bea_data/regional/states/MS/NGSP.parquet",
+      "start_date": "1997-01-01 00:00:00",
+      "end_date": "2024-01-01 00:00:00"
+    },
+    {
+      "state": "Missouri",
+      "state_code": "MO",
+      "measure": "Nominal Gross State Product",
+      "series_id": "MONGSP",
+      "records": 28,
+      "file": "bea_data/regional/states/MO/NGSP.parquet",
+      "start_date": "1997-01-01 00:00:00",
+      "end_date": "2024-01-01 00:00:00"
+    },
+    {
+      "state": "Missouri",
+      "state_code": "MO",
+      "measure": "Real Gross State Product",
+      "series_id": "MORGSP",
+      "records": 28,
+      "file": "bea_data/regional/states/MO/RGSP.parquet",
+      "start_date": "1997-01-01 00:00:00",
+      "end_date": "2024-01-01 00:00:00"
+    },
+    {
+      "state": "Montana",
+      "state_code": "MT",
+      "measure": "Nominal Gross State Product",
+      "series_id": "MTNGSP",
+      "records": 28,
+      "file": "bea_data/regional/states/MT/NGSP.parquet",
+      "start_date": "1997-01-01 00:00:00",
+      "end_date": "2024-01-01 00:00:00"
+    },
+    {
+      "state": "Montana",
+      "state_code": "MT",
+      "measure": "Real Gross State Product",
+      "series_id": "MTRGSP",
+      "records": 28,
+      "file": "bea_data/regional/states/MT/RGSP.parquet",
+      "start_date": "1997-01-01 00:00:00",
+      "end_date": "2024-01-01 00:00:00"
+    },
+    {
+      "state": "Nebraska",
+      "state_code": "NE",
+      "measure": "Nominal Gross State Product",
+      "series_id": "NENGSP",
+      "records": 28,
+      "file": "bea_data/regional/states/NE/NGSP.parquet",
+      "start_date": "1997-01-01 00:00:00",
+      "end_date": "2024-01-01 00:00:00"
+    },
+    {
+      "state": "Nebraska",
+      "state_code": "NE",
+      "measure": "Real Gross State Product",
+      "series_id": "NERGSP",
+      "records": 28,
+      "file": "bea_data/regional/states/NE/RGSP.parquet",
+      "start_date": "1997-01-01 00:00:00",
+      "end_date": "2024-01-01 00:00:00"
+    },
+    {
+      "state": "Nevada",
+      "state_code": "NV",
+      "measure": "Nominal Gross State Product",
+      "series_id": "NVNGSP",
+      "records": 28,
+      "file": "bea_data/regional/states/NV/NGSP.parquet",
+      "start_date": "1997-01-01 00:00:00",
+      "end_date": "2024-01-01 00:00:00"
+    },
+    {
+      "state": "Nevada",
+      "state_code": "NV",
+      "measure": "Real Gross State Product",
+      "series_id": "NVRGSP",
+      "records": 28,
+      "file": "bea_data/regional/states/NV/RGSP.parquet",
+      "start_date": "1997-01-01 00:00:00",
+      "end_date": "2024-01-01 00:00:00"
+    },
+    {
+      "state": "New Hampshire",
+      "state_code": "NH",
+      "measure": "Nominal Gross State Product",
+      "series_id": "NHNGSP",
+      "records": 28,
+      "file": "bea_data/regional/states/NH/NGSP.parquet",
+      "start_date": "1997-01-01 00:00:00",
+      "end_date": "2024-01-01 00:00:00"
+    },
+    {
+      "state": "New Hampshire",
+      "state_code": "NH",
+      "measure": "Real Gross State Product",
+      "series_id": "NHRGSP",
+      "records": 28,
+      "file": "bea_data/regional/states/NH/RGSP.parquet",
+      "start_date": "1997-01-01 00:00:00",
+      "end_date": "2024-01-01 00:00:00"
+    },
+    {
+      "state": "New Jersey",
+      "state_code": "NJ",
+      "measure": "Nominal Gross State Product",
+      "series_id": "NJNGSP",
+      "records": 28,
+      "file": "bea_data/regional/states/NJ/NGSP.parquet",
+      "start_date": "1997-01-01 00:00:00",
+      "end_date": "2024-01-01 00:00:00"
+    },
+    {
+      "state": "New Jersey",
+      "state_code": "NJ",
+      "measure": "Real Gross State Product",
+      "series_id": "NJRGSP",
+      "records": 28,
+      "file": "bea_data/regional/states/NJ/RGSP.parquet",
+      "start_date": "1997-01-01 00:00:00",
+      "end_date": "2024-01-01 00:00:00"
+    },
+    {
+      "state": "New Mexico",
+      "state_code": "NM",
+      "measure": "Nominal Gross State Product",
+      "series_id": "NMNGSP",
+      "records": 28,
+      "file": "bea_data/regional/states/NM/NGSP.parquet",
+      "start_date": "1997-01-01 00:00:00",
+      "end_date": "2024-01-01 00:00:00"
+    },
+    {
+      "state": "New Mexico",
+      "state_code": "NM",
+      "measure": "Real Gross State Product",
+      "series_id": "NMRGSP",
+      "records": 28,
+      "file": "bea_data/regional/states/NM/RGSP.parquet",
+      "start_date": "1997-01-01 00:00:00",
+      "end_date": "2024-01-01 00:00:00"
+    },
+    {
+      "state": "New York",
+      "state_code": "NY",
+      "measure": "Nominal Gross State Product",
+      "series_id": "NYNGSP",
+      "records": 28,
+      "file": "bea_data/regional/states/NY/NGSP.parquet",
+      "start_date": "1997-01-01 00:00:00",
+      "end_date": "2024-01-01 00:00:00"
+    },
+    {
+      "state": "New York",
+      "state_code": "NY",
+      "measure": "Real Gross State Product",
+      "series_id": "NYRGSP",
+      "records": 28,
+      "file": "bea_data/regional/states/NY/RGSP.parquet",
+      "start_date": "1997-01-01 00:00:00",
+      "end_date": "2024-01-01 00:00:00"
+    },
+    {
+      "state": "North Carolina",
+      "state_code": "NC",
+      "measure": "Nominal Gross State Product",
+      "series_id": "NCNGSP",
+      "records": 28,
+      "file": "bea_data/regional/states/NC/NGSP.parquet",
+      "start_date": "1997-01-01 00:00:00",
+      "end_date": "2024-01-01 00:00:00"
+    },
+    {
+      "state": "North Carolina",
+      "state_code": "NC",
+      "measure": "Real Gross State Product",
+      "series_id": "NCRGSP",
+      "records": 28,
+      "file": "bea_data/regional/states/NC/RGSP.parquet",
+      "start_date": "1997-01-01 00:00:00",
+      "end_date": "2024-01-01 00:00:00"
+    },
+    {
+      "state": "North Dakota",
+      "state_code": "ND",
+      "measure": "Real Gross State Product",
+      "series_id": "NDRGSP",
+      "records": 28,
+      "file": "bea_data/regional/states/ND/RGSP.parquet",
+      "start_date": "1997-01-01 00:00:00",
+      "end_date": "2024-01-01 00:00:00"
+    },
+    {
+      "state": "Ohio",
+      "state_code": "OH",
+      "measure": "Nominal Gross State Product",
+      "series_id": "OHNGSP",
+      "records": 28,
+      "file": "bea_data/regional/states/OH/NGSP.parquet",
+      "start_date": "1997-01-01 00:00:00",
+      "end_date": "2024-01-01 00:00:00"
+    },
+    {
+      "state": "Ohio",
+      "state_code": "OH",
+      "measure": "Real Gross State Product",
+      "series_id": "OHRGSP",
+      "records": 28,
+      "file": "bea_data/regional/states/OH/RGSP.parquet",
+      "start_date": "1997-01-01 00:00:00",
+      "end_date": "2024-01-01 00:00:00"
+    },
+    {
+      "state": "Oklahoma",
+      "state_code": "OK",
+      "measure": "Nominal Gross State Product",
+      "series_id": "OKNGSP",
+      "records": 28,
+      "file": "bea_data/regional/states/OK/NGSP.parquet",
+      "start_date": "1997-01-01 00:00:00",
+      "end_date": "2024-01-01 00:00:00"
+    },
+    {
+      "state": "Oklahoma",
+      "state_code": "OK",
+      "measure": "Real Gross State Product",
+      "series_id": "OKRGSP",
+      "records": 28,
+      "file": "bea_data/regional/states/OK/RGSP.parquet",
+      "start_date": "1997-01-01 00:00:00",
+      "end_date": "2024-01-01 00:00:00"
+    },
+    {
+      "state": "Oregon",
+      "state_code": "OR",
+      "measure": "Nominal Gross State Product",
+      "series_id": "ORNGSP",
+      "records": 28,
+      "file": "bea_data/regional/states/OR/NGSP.parquet",
+      "start_date": "1997-01-01 00:00:00",
+      "end_date": "2024-01-01 00:00:00"
+    },
+    {
+      "state": "Oregon",
+      "state_code": "OR",
+      "measure": "Real Gross State Product",
+      "series_id": "ORRGSP",
+      "records": 28,
+      "file": "bea_data/regional/states/OR/RGSP.parquet",
+      "start_date": "1997-01-01 00:00:00",
+      "end_date": "2024-01-01 00:00:00"
+    },
+    {
+      "state": "Pennsylvania",
+      "state_code": "PA",
+      "measure": "Nominal Gross State Product",
+      "series_id": "PANGSP",
+      "records": 28,
+      "file": "bea_data/regional/states/PA/NGSP.parquet",
+      "start_date": "1997-01-01 00:00:00",
+      "end_date": "2024-01-01 00:00:00"
+    },
+    {
+      "state": "Pennsylvania",
+      "state_code": "PA",
+      "measure": "Real Gross State Product",
+      "series_id": "PARGSP",
+      "records": 28,
+      "file": "bea_data/regional/states/PA/RGSP.parquet",
+      "start_date": "1997-01-01 00:00:00",
+      "end_date": "2024-01-01 00:00:00"
+    },
+    {
+      "state": "Rhode Island",
+      "state_code": "RI",
+      "measure": "Nominal Gross State Product",
+      "series_id": "RINGSP",
+      "records": 28,
+      "file": "bea_data/regional/states/RI/NGSP.parquet",
+      "start_date": "1997-01-01 00:00:00",
+      "end_date": "2024-01-01 00:00:00"
+    },
+    {
+      "state": "Rhode Island",
+      "state_code": "RI",
+      "measure": "Real Gross State Product",
+      "series_id": "RIRGSP",
+      "records": 28,
+      "file": "bea_data/regional/states/RI/RGSP.parquet",
+      "start_date": "1997-01-01 00:00:00",
+      "end_date": "2024-01-01 00:00:00"
+    },
+    {
+      "state": "South Carolina",
+      "state_code": "SC",
+      "measure": "Nominal Gross State Product",
+      "series_id": "SCNGSP",
+      "records": 28,
+      "file": "bea_data/regional/states/SC/NGSP.parquet",
+      "start_date": "1997-01-01 00:00:00",
+      "end_date": "2024-01-01 00:00:00"
+    },
+    {
+      "state": "South Carolina",
+      "state_code": "SC",
+      "measure": "Real Gross State Product",
+      "series_id": "SCRGSP",
+      "records": 28,
+      "file": "bea_data/regional/states/SC/RGSP.parquet",
+      "start_date": "1997-01-01 00:00:00",
+      "end_date": "2024-01-01 00:00:00"
+    },
+    {
+      "state": "South Dakota",
+      "state_code": "SD",
+      "measure": "Nominal Gross State Product",
+      "series_id": "SDNGSP",
+      "records": 28,
+      "file": "bea_data/regional/states/SD/NGSP.parquet",
+      "start_date": "1997-01-01 00:00:00",
+      "end_date": "2024-01-01 00:00:00"
+    },
+    {
+      "state": "South Dakota",
+      "state_code": "SD",
+      "measure": "Real Gross State Product",
+      "series_id": "SDRGSP",
+      "records": 28,
+      "file": "bea_data/regional/states/SD/RGSP.parquet",
+      "start_date": "1997-01-01 00:00:00",
+      "end_date": "2024-01-01 00:00:00"
+    },
+    {
+      "state": "Tennessee",
+      "state_code": "TN",
+      "measure": "Nominal Gross State Product",
+      "series_id": "TNNGSP",
+      "records": 28,
+      "file": "bea_data/regional/states/TN/NGSP.parquet",
+      "start_date": "1997-01-01 00:00:00",
+      "end_date": "2024-01-01 00:00:00"
+    },
+    {
+      "state": "Tennessee",
+      "state_code": "TN",
+      "measure": "Real Gross State Product",
+      "series_id": "TNRGSP",
+      "records": 28,
+      "file": "bea_data/regional/states/TN/RGSP.parquet",
+      "start_date": "1997-01-01 00:00:00",
+      "end_date": "2024-01-01 00:00:00"
+    },
+    {
+      "state": "Texas",
+      "state_code": "TX",
+      "measure": "Nominal Gross State Product",
+      "series_id": "TXNGSP",
+      "records": 28,
+      "file": "bea_data/regional/states/TX/NGSP.parquet",
+      "start_date": "1997-01-01 00:00:00",
+      "end_date": "2024-01-01 00:00:00"
+    },
+    {
+      "state": "Texas",
+      "state_code": "TX",
+      "measure": "Real Gross State Product",
+      "series_id": "TXRGSP",
+      "records": 28,
+      "file": "bea_data/regional/states/TX/RGSP.parquet",
+      "start_date": "1997-01-01 00:00:00",
+      "end_date": "2024-01-01 00:00:00"
+    },
+    {
+      "state": "Utah",
+      "state_code": "UT",
+      "measure": "Nominal Gross State Product",
+      "series_id": "UTNGSP",
+      "records": 28,
+      "file": "bea_data/regional/states/UT/NGSP.parquet",
+      "start_date": "1997-01-01 00:00:00",
+      "end_date": "2024-01-01 00:00:00"
+    },
+    {
+      "state": "Vermont",
+      "state_code": "VT",
+      "measure": "Nominal Gross State Product",
+      "series_id": "VTNGSP",
+      "records": 28,
+      "file": "bea_data/regional/states/VT/NGSP.parquet",
+      "start_date": "1997-01-01 00:00:00",
+      "end_date": "2024-01-01 00:00:00"
+    },
+    {
+      "state": "Vermont",
+      "state_code": "VT",
+      "measure": "Real Gross State Product",
+      "series_id": "VTRGSP",
+      "records": 28,
+      "file": "bea_data/regional/states/VT/RGSP.parquet",
+      "start_date": "1997-01-01 00:00:00",
+      "end_date": "2024-01-01 00:00:00"
+    },
+    {
+      "state": "Virginia",
+      "state_code": "VA",
+      "measure": "Nominal Gross State Product",
+      "series_id": "VANGSP",
+      "records": 28,
+      "file": "bea_data/regional/states/VA/NGSP.parquet",
+      "start_date": "1997-01-01 00:00:00",
+      "end_date": "2024-01-01 00:00:00"
+    },
+    {
+      "state": "Virginia",
+      "state_code": "VA",
+      "measure": "Real Gross State Product",
+      "series_id": "VARGSP",
+      "records": 28,
+      "file": "bea_data/regional/states/VA/RGSP.parquet",
+      "start_date": "1997-01-01 00:00:00",
+      "end_date": "2024-01-01 00:00:00"
+    },
+    {
+      "state": "Washington",
+      "state_code": "WA",
+      "measure": "Nominal Gross State Product",
+      "series_id": "WANGSP",
+      "records": 28,
+      "file": "bea_data/regional/states/WA/NGSP.parquet",
+      "start_date": "1997-01-01 00:00:00",
+      "end_date": "2024-01-01 00:00:00"
+    },
+    {
+      "state": "Washington",
+      "state_code": "WA",
+      "measure": "Real Gross State Product",
+      "series_id": "WARGSP",
+      "records": 28,
+      "file": "bea_data/regional/states/WA/RGSP.parquet",
+      "start_date": "1997-01-01 00:00:00",
+      "end_date": "2024-01-01 00:00:00"
+    },
+    {
+      "state": "West Virginia",
+      "state_code": "WV",
+      "measure": "Nominal Gross State Product",
+      "series_id": "WVNGSP",
+      "records": 28,
+      "file": "bea_data/regional/states/WV/NGSP.parquet",
+      "start_date": "1997-01-01 00:00:00",
+      "end_date": "2024-01-01 00:00:00"
+    },
+    {
+      "state": "West Virginia",
+      "state_code": "WV",
+      "measure": "Real Gross State Product",
+      "series_id": "WVRGSP",
+      "records": 28,
+      "file": "bea_data/regional/states/WV/RGSP.parquet",
+      "start_date": "1997-01-01 00:00:00",
+      "end_date": "2024-01-01 00:00:00"
+    },
+    {
+      "state": "Wisconsin",
+      "state_code": "WI",
+      "measure": "Nominal Gross State Product",
+      "series_id": "WINGSP",
+      "records": 28,
+      "file": "bea_data/regional/states/WI/NGSP.parquet",
+      "start_date": "1997-01-01 00:00:00",
+      "end_date": "2024-01-01 00:00:00"
+    },
+    {
+      "state": "Wisconsin",
+      "state_code": "WI",
+      "measure": "Real Gross State Product",
+      "series_id": "WIRGSP",
+      "records": 28,
+      "file": "bea_data/regional/states/WI/RGSP.parquet",
+      "start_date": "1997-01-01 00:00:00",
+      "end_date": "2024-01-01 00:00:00"
+    },
+    {
+      "state": "Wyoming",
+      "state_code": "WY",
+      "measure": "Nominal Gross State Product",
+      "series_id": "WYNGSP",
+      "records": 28,
+      "file": "bea_data/regional/states/WY/NGSP.parquet",
+      "start_date": "1997-01-01 00:00:00",
+      "end_date": "2024-01-01 00:00:00"
+    },
+    {
+      "state": "Wyoming",
+      "state_code": "WY",
+      "measure": "Real Gross State Product",
+      "series_id": "WYRGSP",
+      "records": 28,
+      "file": "bea_data/regional/states/WY/RGSP.parquet",
+      "start_date": "1997-01-01 00:00:00",
+      "end_date": "2024-01-01 00:00:00"
+    },
+    {
+      "state": "District of Columbia",
+      "state_code": "DC",
+      "measure": "Nominal Gross State Product",
+      "series_id": "DCNGSP",
+      "records": 28,
+      "file": "bea_data/regional/states/DC/NGSP.parquet",
+      "start_date": "1997-01-01 00:00:00",
+      "end_date": "2024-01-01 00:00:00"
+    },
+    {
+      "state": "District of Columbia",
+      "state_code": "DC",
+      "measure": "Real Gross State Product",
+      "series_id": "DCRGSP",
+      "records": 28,
+      "file": "bea_data/regional/states/DC/RGSP.parquet",
+      "start_date": "1997-01-01 00:00:00",
+      "end_date": "2024-01-01 00:00:00"
+    },
+    {
+      "geography": "United States",
+      "measure": "Gross Domestic Product",
+      "series_id": "GDP",
+      "records": 319,
+      "file": "bea_data/regional/national/GDP.parquet"
+    },
+    {
+      "geography": "United States",
+      "measure": "Real Gross Domestic Product",
+      "series_id": "GDPC1",
+      "records": 315,
+      "file": "bea_data/regional/national/GDPC1.parquet"
+    }
+  ],
+  "errors": [
+    {
+      "series_id": "MSRGSP",
+      "state": "Mississippi",
+      "measure": "Real Gross State Product",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "NDNGSP",
+      "state": "North Dakota",
+      "measure": "Nominal Gross State Product",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    },
+    {
+      "series_id": "UTRGSP",
+      "state": "Utah",
+      "measure": "Real Gross State Product",
+      "error": "Too Many Requests.  Exceeded Rate Limit"
+    }
+  ],
+  "by_state": {
+    "AL": {
+      "name": "Alabama",
+      "files": 2,
+      "records": 56
+    },
+    "AK": {
+      "name": "Alaska",
+      "files": 2,
+      "records": 56
+    },
+    "AZ": {
+      "name": "Arizona",
+      "files": 2,
+      "records": 56
+    },
+    "AR": {
+      "name": "Arkansas",
+      "files": 2,
+      "records": 56
+    },
+    "CA": {
+      "name": "California",
+      "files": 2,
+      "records": 56
+    },
+    "CO": {
+      "name": "Colorado",
+      "files": 2,
+      "records": 56
+    },
+    "CT": {
+      "name": "Connecticut",
+      "files": 2,
+      "records": 56
+    },
+    "DE": {
+      "name": "Delaware",
+      "files": 2,
+      "records": 56
+    },
+    "MN": {
+      "name": "Minnesota",
+      "files": 2,
+      "records": 56
+    },
+    "MS": {
+      "name": "Mississippi",
+      "files": 1,
+      "records": 28
+    },
+    "MO": {
+      "name": "Missouri",
+      "files": 2,
+      "records": 56
+    },
+    "MT": {
+      "name": "Montana",
+      "files": 2,
+      "records": 56
+    },
+    "NE": {
+      "name": "Nebraska",
+      "files": 2,
+      "records": 56
+    },
+    "NV": {
+      "name": "Nevada",
+      "files": 2,
+      "records": 56
+    },
+    "NH": {
+      "name": "New Hampshire",
+      "files": 2,
+      "records": 56
+    },
+    "NJ": {
+      "name": "New Jersey",
+      "files": 2,
+      "records": 56
+    },
+    "NM": {
+      "name": "New Mexico",
+      "files": 2,
+      "records": 56
+    },
+    "NY": {
+      "name": "New York",
+      "files": 2,
+      "records": 56
+    },
+    "NC": {
+      "name": "North Carolina",
+      "files": 2,
+      "records": 56
+    },
+    "ND": {
+      "name": "North Dakota",
+      "files": 1,
+      "records": 28
+    },
+    "OH": {
+      "name": "Ohio",
+      "files": 2,
+      "records": 56
+    },
+    "OK": {
+      "name": "Oklahoma",
+      "files": 2,
+      "records": 56
+    },
+    "OR": {
+      "name": "Oregon",
+      "files": 2,
+      "records": 56
+    },
+    "PA": {
+      "name": "Pennsylvania",
+      "files": 2,
+      "records": 56
+    },
+    "RI": {
+      "name": "Rhode Island",
+      "files": 2,
+      "records": 56
+    },
+    "SC": {
+      "name": "South Carolina",
+      "files": 2,
+      "records": 56
+    },
+    "SD": {
+      "name": "South Dakota",
+      "files": 2,
+      "records": 56
+    },
+    "TN": {
+      "name": "Tennessee",
+      "files": 2,
+      "records": 56
+    },
+    "TX": {
+      "name": "Texas",
+      "files": 2,
+      "records": 56
+    },
+    "UT": {
+      "name": "Utah",
+      "files": 1,
+      "records": 28
+    },
+    "VT": {
+      "name": "Vermont",
+      "files": 2,
+      "records": 56
+    },
+    "VA": {
+      "name": "Virginia",
+      "files": 2,
+      "records": 56
+    },
+    "WA": {
+      "name": "Washington",
+      "files": 2,
+      "records": 56
+    },
+    "WV": {
+      "name": "West Virginia",
+      "files": 2,
+      "records": 56
+    },
+    "WI": {
+      "name": "Wisconsin",
+      "files": 2,
+      "records": 56
+    },
+    "WY": {
+      "name": "Wyoming",
+      "files": 2,
+      "records": 56
+    },
+    "DC": {
+      "name": "District of Columbia",
+      "files": 2,
+      "records": 56
+    }
+  },
+  "by_measure": {
+    "Nominal Gross State Product": {
+      "files": 36,
+      "records": 1008
+    },
+    "Real Gross State Product": {
+      "files": 35,
+      "records": 980
+    },
+    "Gross Domestic Product": {
+      "files": 1,
+      "records": 319
+    },
+    "Real Gross Domestic Product": {
+      "files": 1,
+      "records": 315
+    }
+  }
+}

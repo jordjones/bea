@@ -1,0 +1,90 @@
+{
+  "phase": "final-02-percent",
+  "date": "2026-01-28T09:31:44.285241",
+  "monthly_nipa": {
+    "downloaded": [
+      {
+        "table_id": "T20600",
+        "description": "Personal Income and Disposition, Monthly",
+        "records": 2580
+      },
+      {
+        "table_id": "T20700B",
+        "description": "Wages and Salaries by Industry, Monthly",
+        "records": 480
+      },
+      {
+        "table_id": "T20805",
+        "description": "PCE by Major Type, Monthly",
+        "records": 1860
+      },
+      {
+        "table_id": "T20806",
+        "description": "Real PCE by Major Type, Monthly",
+        "records": 1860
+      }
+    ],
+    "errors": []
+  },
+  "iip_strategic": {
+    "downloaded": [],
+    "count": 0
+  },
+  "additional_services": {
+    "downloaded": [
+      {
+        "service": "ComputerServices",
+        "country": "Switzerland",
+        "trade": "Exports",
+        "records": 2716
+      },
+      {
+        "service": "ComputerServices",
+        "country": "Switzerland",
+        "trade": "Imports",
+        "records": 2716
+      },
+      {
+        "service": "AllServicesTrade",
+        "country": "Singapore",
+        "trade": "Exports",
+        "records": 2716
+      },
+      {
+        "service": "AllServicesTrade",
+        "country": "Singapore",
+        "trade": "Imports",
+        "records": 2716
+      },
+      {
+        "service": "FinancialServices",
+        "country": "Singapore",
+        "trade": "Exports",
+        "records": 2716
+      },
+      {
+        "service": "FinancialServices",
+        "country": "Singapore",
+        "trade": "Imports",
+        "records": 2716
+      },
+      {
+        "service": "ComputerServices",
+        "country": "Singapore",
+        "trade": "Exports",
+        "records": 2716
+      },
+      {
+        "service": "ComputerServices",
+        "country": "Singapore",
+        "trade": "Imports",
+        "records": 2716
+      }
+    ],
+    "count": 8
+  },
+  "summary": {
+    "total_files": 12,
+    "total_records": 28508
+  }
+}

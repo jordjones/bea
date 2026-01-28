@@ -1,0 +1,132 @@
+{
+  "completion_date": "2026-01-28T01:45:15.365969",
+  "total_files": 23,
+  "total_requests": 293,
+  "files": [
+    {
+      "dataset": "ITA",
+      "file": "BalGds_All_A.parquet",
+      "records": 2675
+    },
+    {
+      "dataset": "ITA",
+      "file": "BalServ_All_A.parquet",
+      "records": 2675
+    },
+    {
+      "dataset": "ITA",
+      "file": "BalGdsServ_All_A.parquet",
+      "records": 2467
+    },
+    {
+      "dataset": "ITA",
+      "file": "BalPrimInc_All_A.parquet",
+      "records": 835
+    },
+    {
+      "dataset": "ITA",
+      "file": "BalSecInc_All_A.parquet",
+      "records": 835
+    },
+    {
+      "dataset": "ITA",
+      "file": "BalCurrAcct_All_A.parquet",
+      "records": 835
+    },
+    {
+      "dataset": "ITA",
+      "file": "BalCapAcct_All_A.parquet",
+      "records": 835
+    },
+    {
+      "dataset": "ITA",
+      "file": "ExpGds_All_A.parquet",
+      "records": 2675
+    },
+    {
+      "dataset": "ITA",
+      "file": "ExpServ_All_A.parquet",
+      "records": 2675
+    },
+    {
+      "dataset": "ITA",
+      "file": "ImpGds_All_A.parquet",
+      "records": 2675
+    },
+    {
+      "dataset": "ITA",
+      "file": "ImpServ_All_A.parquet",
+      "records": 2675
+    },
+    {
+      "dataset": "ITA",
+      "file": "CompOfEmplRec_All_A.parquet",
+      "records": 835
+    },
+    {
+      "dataset": "ITA",
+      "file": "CompOfEmplPay_All_A.parquet",
+      "records": 835
+    },
+    {
+      "dataset": "InputOutput",
+      "file": "table_56_all_years.parquet",
+      "records": 7616
+    },
+    {
+      "dataset": "InputOutput",
+      "file": "table_57_all_years.parquet",
+      "records": 147168
+    },
+    {
+      "dataset": "InputOutput",
+      "file": "table_58_all_years.parquet",
+      "records": 8568
+    },
+    {
+      "dataset": "InputOutput",
+      "file": "table_59_all_years.parquet",
+      "records": 151256
+    },
+    {
+      "dataset": "InputOutput",
+      "file": "table_60_all_years.parquet",
+      "records": 6720
+    },
+    {
+      "dataset": "InputOutput",
+      "file": "table_61_all_years.parquet",
+      "records": 143136
+    },
+    {
+      "dataset": "InputOutput",
+      "file": "table_258_all_years.parquet",
+      "records": 13162
+    },
+    {
+      "dataset": "InputOutput",
+      "file": "table_259_all_years.parquet",
+      "records": 126896
+    },
+    {
+      "dataset": "InputOutput",
+      "file": "table_261_all_years.parquet",
+      "records": 8217
+    },
+    {
+      "dataset": "InputOutput",
+      "file": "table_262_all_years.parquet",
+      "records": 43764
+    }
+  ],
+  "by_dataset": {
+    "ITA": {
+      "files": 13,
+      "records": 23527
+    },
+    "InputOutput": {
+      "files": 10,
+      "records": 656503
+    }
+  }
+}

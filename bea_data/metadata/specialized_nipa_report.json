@@ -1,0 +1,47 @@
+{
+  "phase": "specialized-nipa",
+  "date": "2026-01-28T05:58:08.572316",
+  "downloaded": [],
+  "errors": [
+    {
+      "table_id": "T20600",
+      "error": "No data returned"
+    },
+    {
+      "table_id": "T20700",
+      "error": "No data returned"
+    },
+    {
+      "table_id": "T21000",
+      "error": "No data returned"
+    },
+    {
+      "table_id": "T21100",
+      "error": "No data returned"
+    },
+    {
+      "table_id": "T21200",
+      "error": "No data returned"
+    },
+    {
+      "table_id": "T21300",
+      "error": "No data returned"
+    },
+    {
+      "table_id": "T31500",
+      "error": "No data returned"
+    },
+    {
+      "table_id": "T31600",
+      "error": "No data returned"
+    },
+    {
+      "table_id": "T60100",
+      "error": "No data returned"
+    },
+    {
+      "table_id": "T60200",
+      "error": "No data returned"
+    }
+  ]
+}

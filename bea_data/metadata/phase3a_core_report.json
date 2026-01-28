@@ -1,0 +1,356 @@
+{
+  "phase": "3A-core",
+  "completion_date": "2026-01-28T03:42:55.018451",
+  "total_files": 46,
+  "total_requests": 627,
+  "files": [
+    {
+      "phase": "3A",
+      "dataset": "MNE",
+      "file": "CountryByIndustry_2020_2023.parquet",
+      "records": 52800,
+      "direction": "outward",
+      "classification": "CountryByIndustry"
+    },
+    {
+      "phase": "3A",
+      "dataset": "MNE",
+      "file": "Country_2020_2023.parquet",
+      "records": 8232,
+      "direction": "outward",
+      "classification": "Country"
+    },
+    {
+      "phase": "3A",
+      "dataset": "MNE",
+      "file": "Industry_2020_2023.parquet",
+      "records": 8556,
+      "direction": "outward",
+      "classification": "Industry"
+    },
+    {
+      "phase": "3A",
+      "dataset": "MNE",
+      "file": "CountryByIndustry_2020_2023.parquet",
+      "records": 15360,
+      "direction": "inward",
+      "classification": "CountryByIndustry"
+    },
+    {
+      "phase": "3A",
+      "dataset": "MNE",
+      "file": "Country_2020_2023.parquet",
+      "records": 8742,
+      "direction": "inward",
+      "classification": "Country"
+    },
+    {
+      "phase": "3A",
+      "dataset": "MNE",
+      "file": "Industry_2020_2023.parquet",
+      "records": 11914,
+      "direction": "inward",
+      "classification": "Industry"
+    },
+    {
+      "phase": "3A",
+      "dataset": "MNE",
+      "file": "Country_2020_2023.parquet",
+      "records": 3276,
+      "direction": "state",
+      "classification": "Country"
+    },
+    {
+      "phase": "3A",
+      "dataset": "ITA",
+      "file": "China_BalGds_A.parquet",
+      "records": 26,
+      "country": "China"
+    },
+    {
+      "phase": "3A",
+      "dataset": "ITA",
+      "file": "Mexico_BalGds_A.parquet",
+      "records": 26,
+      "country": "Mexico"
+    },
+    {
+      "phase": "3A",
+      "dataset": "ITA",
+      "file": "Canada_BalGds_A.parquet",
+      "records": 26,
+      "country": "Canada"
+    },
+    {
+      "phase": "3A",
+      "dataset": "ITA",
+      "file": "Japan_BalGds_A.parquet",
+      "records": 26,
+      "country": "Japan"
+    },
+    {
+      "phase": "3A",
+      "dataset": "ITA",
+      "file": "Germany_BalGds_A.parquet",
+      "records": 26,
+      "country": "Germany"
+    },
+    {
+      "phase": "3A",
+      "dataset": "ITA",
+      "file": "France_BalGds_A.parquet",
+      "records": 26,
+      "country": "France"
+    },
+    {
+      "phase": "3A",
+      "dataset": "ITA",
+      "file": "India_BalGds_A.parquet",
+      "records": 26,
+      "country": "India"
+    },
+    {
+      "phase": "3A",
+      "dataset": "ITA",
+      "file": "Taiwan_BalGds_A.parquet",
+      "records": 26,
+      "country": "Taiwan"
+    },
+    {
+      "phase": "3A",
+      "dataset": "ITA",
+      "file": "Vietnam_BalGds_A.parquet",
+      "records": 26,
+      "country": "Vietnam"
+    },
+    {
+      "phase": "3A",
+      "dataset": "ITA",
+      "file": "Ireland_BalGds_A.parquet",
+      "records": 26,
+      "country": "Ireland"
+    },
+    {
+      "phase": "3A",
+      "dataset": "ITA",
+      "file": "Brazil_BalGds_A.parquet",
+      "records": 26,
+      "country": "Brazil"
+    },
+    {
+      "phase": "3A",
+      "dataset": "ITA",
+      "file": "Switzerland_BalGds_A.parquet",
+      "records": 26,
+      "country": "Switzerland"
+    },
+    {
+      "phase": "3A",
+      "dataset": "ITA",
+      "file": "Italy_BalGds_A.parquet",
+      "records": 26,
+      "country": "Italy"
+    },
+    {
+      "phase": "3A",
+      "dataset": "ITA",
+      "file": "Netherlands_BalGds_A.parquet",
+      "records": 26,
+      "country": "Netherlands"
+    },
+    {
+      "phase": "3A",
+      "dataset": "ITA",
+      "file": "Singapore_BalGds_A.parquet",
+      "records": 26,
+      "country": "Singapore"
+    },
+    {
+      "phase": "3A",
+      "dataset": "ITA",
+      "file": "Malaysia_BalGds_A.parquet",
+      "records": 26,
+      "country": "Malaysia"
+    },
+    {
+      "phase": "3A",
+      "dataset": "ITA",
+      "file": "Belgium_BalGds_A.parquet",
+      "records": 26,
+      "country": "Belgium"
+    },
+    {
+      "phase": "3A",
+      "dataset": "ITA",
+      "file": "Thailand_BalGds_A.parquet",
+      "records": 26,
+      "country": "Thailand"
+    },
+    {
+      "phase": "3A",
+      "dataset": "UnderlyingGDPbyIndustry",
+      "file": "table_210_all_years_A.parquet",
+      "records": 5348,
+      "table_id": "210"
+    },
+    {
+      "phase": "3A",
+      "dataset": "UnderlyingGDPbyIndustry",
+      "file": "table_211_all_years_A.parquet",
+      "records": 5348,
+      "table_id": "211"
+    },
+    {
+      "phase": "3A",
+      "dataset": "UnderlyingGDPbyIndustry",
+      "file": "table_212_all_years_A.parquet",
+      "records": 5348,
+      "table_id": "212"
+    },
+    {
+      "phase": "3A",
+      "dataset": "UnderlyingGDPbyIndustry",
+      "file": "table_213_all_years_A.parquet",
+      "records": 5157,
+      "table_id": "213"
+    },
+    {
+      "phase": "3A",
+      "dataset": "UnderlyingGDPbyIndustry",
+      "file": "table_214_all_years_A.parquet",
+      "records": 5376,
+      "table_id": "214"
+    },
+    {
+      "phase": "3A",
+      "dataset": "UnderlyingGDPbyIndustry",
+      "file": "table_215_all_years_A.parquet",
+      "records": 5348,
+      "table_id": "215"
+    },
+    {
+      "phase": "3A",
+      "dataset": "UnderlyingGDPbyIndustry",
+      "file": "table_216_all_years_A.parquet",
+      "records": 5157,
+      "table_id": "216"
+    },
+    {
+      "phase": "3A",
+      "dataset": "UnderlyingGDPbyIndustry",
+      "file": "table_217_all_years_A.parquet",
+      "records": 5157,
+      "table_id": "217"
+    },
+    {
+      "phase": "3A",
+      "dataset": "UnderlyingGDPbyIndustry",
+      "file": "table_218_all_years_A.parquet",
+      "records": 5157,
+      "table_id": "218"
+    },
+    {
+      "phase": "3A",
+      "dataset": "UnderlyingGDPbyIndustry",
+      "file": "table_219_all_years_A.parquet",
+      "records": 5348,
+      "table_id": "219"
+    },
+    {
+      "phase": "3A",
+      "dataset": "UnderlyingGDPbyIndustry",
+      "file": "table_221_all_years_A.parquet",
+      "records": 5348,
+      "table_id": "221"
+    },
+    {
+      "phase": "3A",
+      "dataset": "UnderlyingGDPbyIndustry",
+      "file": "table_223_all_years_A.parquet",
+      "records": 5157,
+      "table_id": "223"
+    },
+    {
+      "phase": "3A",
+      "dataset": "UnderlyingGDPbyIndustry",
+      "file": "table_225_all_years_A.parquet",
+      "records": 5348,
+      "table_id": "225"
+    },
+    {
+      "phase": "3A",
+      "dataset": "UnderlyingGDPbyIndustry",
+      "file": "table_227_all_years_A.parquet",
+      "records": 5157,
+      "table_id": "227"
+    },
+    {
+      "phase": "3A",
+      "dataset": "UnderlyingGDPbyIndustry",
+      "file": "table_229_all_years_A.parquet",
+      "records": 5292,
+      "table_id": "229"
+    },
+    {
+      "phase": "3A",
+      "dataset": "UnderlyingGDPbyIndustry",
+      "file": "table_230_all_years_A.parquet",
+      "records": 5292,
+      "table_id": "230"
+    },
+    {
+      "phase": "3A",
+      "dataset": "UnderlyingGDPbyIndustry",
+      "file": "table_231_all_years_A.parquet",
+      "records": 5103,
+      "table_id": "231"
+    },
+    {
+      "phase": "3A",
+      "dataset": "UnderlyingGDPbyIndustry",
+      "file": "table_232_all_years_A.parquet",
+      "records": 5292,
+      "table_id": "232"
+    },
+    {
+      "phase": "3A",
+      "dataset": "UnderlyingGDPbyIndustry",
+      "file": "table_233_all_years_A.parquet",
+      "records": 5103,
+      "table_id": "233"
+    },
+    {
+      "phase": "3A",
+      "dataset": "UnderlyingGDPbyIndustry",
+      "file": "table_234_all_years_A.parquet",
+      "records": 5376,
+      "table_id": "234"
+    },
+    {
+      "phase": "3A",
+      "dataset": "UnderlyingGDPbyIndustry",
+      "file": "table_236_all_years_A.parquet",
+      "records": 5320,
+      "table_id": "236"
+    }
+  ],
+  "errors": [
+    "MNE parent/Industry: no data found",
+    "ITA South Korea: Could not find Data element in response. Potentially no data was available.",
+    "ITA United Kingdom: Could not find Data element in response. Potentially no data was available."
+  ],
+  "by_dataset": {
+    "MNE": {
+      "files": 7,
+      "records": 108880
+    },
+    "ITA": {
+      "files": 18,
+      "records": 468
+    },
+    "UnderlyingGDPbyIndustry": {
+      "files": 21,
+      "records": 110532
+    }
+  }
+}

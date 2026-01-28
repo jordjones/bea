@@ -1,0 +1,206 @@
+{
+  "phase": "income-inequality",
+  "completion_date": "2026-01-28T04:24:25.318433",
+  "total_files": 27,
+  "total_requests": 27,
+  "files": [
+    {
+      "dataset": "NIUnderlyingDetail",
+      "file": "U30400_Q.parquet",
+      "records": 1661,
+      "table_id": "U30400",
+      "description": "Personal Current Tax Receipts"
+    },
+    {
+      "dataset": "NIUnderlyingDetail",
+      "file": "U30600_Q.parquet",
+      "records": 7352,
+      "table_id": "U30600",
+      "description": "Contributions for Government Social Insurance"
+    },
+    {
+      "dataset": "NIUnderlyingDetail",
+      "file": "U30700_Q.parquet",
+      "records": 4059,
+      "table_id": "U30700",
+      "description": "Government Current Transfer Receipts"
+    },
+    {
+      "dataset": "NIUnderlyingDetail",
+      "file": "U31200_Q.parquet",
+      "records": 10476,
+      "table_id": "U31200",
+      "description": "Government Social Benefits"
+    },
+    {
+      "dataset": "NIUnderlyingDetail",
+      "file": "U31300_Q.parquet",
+      "records": 1368,
+      "table_id": "U31300",
+      "description": "Subsidies"
+    },
+    {
+      "dataset": "NIUnderlyingDetail",
+      "file": "U20304_Q.parquet",
+      "records": 11791,
+      "table_id": "U20304",
+      "description": "Price Indexes for PCE by Major Type of Product"
+    },
+    {
+      "dataset": "NIUnderlyingDetail",
+      "file": "U20305_Q.parquet",
+      "records": 12058,
+      "table_id": "U20305",
+      "description": "PCE by Major Type of Product"
+    },
+    {
+      "dataset": "NIUnderlyingDetail",
+      "file": "U20306_Q.parquet",
+      "records": 3450,
+      "table_id": "U20306",
+      "description": "Real PCE by Major Type of Product"
+    },
+    {
+      "dataset": "NIUnderlyingDetail",
+      "file": "U20403_Q.parquet",
+      "records": 99810,
+      "table_id": "U20403",
+      "description": "Real PCE by Major Function"
+    },
+    {
+      "dataset": "NIUnderlyingDetail",
+      "file": "U20404_Q.parquet",
+      "records": 99810,
+      "table_id": "U20404",
+      "description": "Price Indexes for PCE by Major Function"
+    },
+    {
+      "dataset": "NIUnderlyingDetail",
+      "file": "U20405_Q.parquet",
+      "records": 100344,
+      "table_id": "U20405",
+      "description": "PCE by Major Function"
+    },
+    {
+      "dataset": "NIUnderlyingDetail",
+      "file": "U20406_Q.parquet",
+      "records": 30000,
+      "table_id": "U20406",
+      "description": "Real PCE by Major Function"
+    },
+    {
+      "dataset": "NIUnderlyingDetail",
+      "file": "U32400_Q.parquet",
+      "records": 3144,
+      "table_id": "U32400",
+      "description": "Federal Grants-in-Aid to State and Local Governments"
+    },
+    {
+      "dataset": "NIUnderlyingDetail",
+      "file": "U50203_Q.parquet",
+      "records": 4429,
+      "table_id": "U50203",
+      "description": "Real Gross and Net Domestic Investment"
+    },
+    {
+      "dataset": "NIUnderlyingDetail",
+      "file": "U50205_Q.parquet",
+      "records": 5768,
+      "table_id": "U50205",
+      "description": "Gross and Net Domestic Investment by Major Type"
+    },
+    {
+      "dataset": "NIUnderlyingDetail",
+      "file": "U50206_Q.parquet",
+      "records": 4200,
+      "table_id": "U50206",
+      "description": "Real Gross and Net Domestic Investment by Major Type"
+    },
+    {
+      "dataset": "NIUnderlyingDetail",
+      "file": "U51100_Q.parquet",
+      "records": 11165,
+      "table_id": "U51100",
+      "description": "Capital Transfers Paid and Received"
+    },
+    {
+      "dataset": "NIUnderlyingDetail",
+      "file": "U50404_Q.parquet",
+      "records": 12187,
+      "table_id": "U50404",
+      "description": "Price Indexes for Private Fixed Investment in Structures"
+    },
+    {
+      "dataset": "NIUnderlyingDetail",
+      "file": "U50405_Q.parquet",
+      "records": 12721,
+      "table_id": "U50405",
+      "description": "Private Fixed Investment in Structures by Type"
+    },
+    {
+      "dataset": "NIUnderlyingDetail",
+      "file": "U50406_Q.parquet",
+      "records": 3772,
+      "table_id": "U50406",
+      "description": "Real Private Fixed Investment in Structures by Type"
+    },
+    {
+      "dataset": "NIUnderlyingDetail",
+      "file": "U50504_Q.parquet",
+      "records": 12058,
+      "table_id": "U50504",
+      "description": "Price Indexes for Private Fixed Investment in Equipment"
+    },
+    {
+      "dataset": "NIUnderlyingDetail",
+      "file": "U50505_Q.parquet",
+      "records": 12058,
+      "table_id": "U50505",
+      "description": "Private Fixed Investment in Equipment by Type"
+    },
+    {
+      "dataset": "NIUnderlyingDetail",
+      "file": "U50506_Q.parquet",
+      "records": 3450,
+      "table_id": "U50506",
+      "description": "Real Private Fixed Investment in Equipment by Type"
+    },
+    {
+      "dataset": "NIUnderlyingDetail",
+      "file": "U70204_Q.parquet",
+      "records": 12863,
+      "table_id": "U70204",
+      "description": "Price Indexes for Motor Vehicle Output"
+    },
+    {
+      "dataset": "NIUnderlyingDetail",
+      "file": "U70205_Q.parquet",
+      "records": 16343,
+      "table_id": "U70205",
+      "description": "Motor Vehicle Output"
+    },
+    {
+      "dataset": "NIUnderlyingDetail",
+      "file": "U70206_Q.parquet",
+      "records": 5775,
+      "table_id": "U70206",
+      "description": "Real Motor Vehicle Output"
+    },
+    {
+      "dataset": "NIUnderlyingDetail",
+      "file": "U90100_Q.parquet",
+      "records": 3705,
+      "table_id": "U90100",
+      "description": "Reconciliation of Percent Change in GDP"
+    }
+  ],
+  "errors": [
+    "U32500: Error retrieving NIPA data. ErrorDetail: {'Description': 'Data for this table and frequency are not "
+  ],
+  "by_dataset": {
+    "NIUnderlyingDetail": {
+      "files": 27,
+      "records": 505817
+    }
+  }
+}
