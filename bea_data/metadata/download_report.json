@@ -1,0 +1,32 @@
+{
+  "download_date": "2026-01-27T21:58:04.069037",
+  "total_requests": 5,
+  "tiers_completed": [],
+  "files_created": [
+    {
+      "path": "national/nipa/annual/gdp/T10105_X_A.parquet",
+      "size_bytes": 24577,
+      "size_mb": 0.02
+    },
+    {
+      "path": "national/nipa/quarterly/gdp/T10105_2014-2015-2016-2017-2018-2019-2020-2021-2022-2023-2024_Q.parquet",
+      "size_bytes": 15660,
+      "size_mb": 0.01
+    },
+    {
+      "path": "national/nipa/quarterly/gdp/T10101_2014-2015-2016-2017-2018-2019-2020-2021-2022-2023-2024_Q.parquet",
+      "size_bytes": 10689,
+      "size_mb": 0.01
+    },
+    {
+      "path": "national/nipa/quarterly/gdp/T10106_2014-2015-2016-2017-2018-2019-2020-2021-2022-2023-2024_Q.parquet",
+      "size_bytes": 15944,
+      "size_mb": 0.02
+    },
+    {
+      "path": "national/nipa/quarterly/gdp/T20305_2014-2015-2016-2017-2018-2019-2020-2021-2022-2023-2024_Q.parquet",
+      "size_bytes": 17640,
+      "size_mb": 0.02
+    }
+  ]
+}

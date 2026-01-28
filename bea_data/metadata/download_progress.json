@@ -1,11 +1,14 @@
 {
-  "status": "initialized",
-  "tier_completed": 0,
+  "status": "completed",
+  "tier_completed": 1,
   "total_tiers": 6,
-  "requests_made": 0,
+  "requests_made": 5,
   "estimated_total_requests": 1250,
   "data_downloaded_mb": 0,
   "estimated_total_mb": 1200,
   "started": null,
-  "last_updated": "2026-01-27T21:50:11.795991"
+  "last_updated": "2026-01-27T21:58:04.068820",
+  "last_dataset": "Complete",
+  "last_table": "Tier1",
+  "last_year": "All"
 }
