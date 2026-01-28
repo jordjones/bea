@@ -1,0 +1,146 @@
+{
+  "last_updated": "2026-01-27T21:50:11.795685",
+  "version": "1.0",
+  "total_datasets": 13,
+  "datasets": [
+    {
+      "name": "NIPA",
+      "description": "National Income and Product Accounts",
+      "tables": 251,
+      "frequencies": [
+        "A",
+        "Q",
+        "M"
+      ],
+      "year_range": "1929-2024",
+      "local_path": "national/nipa/",
+      "estimated_size_mb": 75,
+      "priority": 1,
+      "status": "not_downloaded"
+    },
+    {
+      "name": "NIUnderlyingDetail",
+      "description": "National Income Underlying Detail",
+      "tables": 150,
+      "frequencies": [
+        "A",
+        "Q"
+      ],
+      "year_range": "1929-2024",
+      "local_path": "national/ni_underlying/",
+      "estimated_size_mb": 50,
+      "priority": 3,
+      "status": "not_downloaded"
+    },
+    {
+      "name": "RegionalIncome",
+      "description": "Regional Personal Income",
+      "geographies": 3200,
+      "frequencies": [
+        "A"
+      ],
+      "year_range": "1969-2024",
+      "local_path": "regional/income/",
+      "estimated_size_mb": 150,
+      "priority": 2,
+      "status": "not_downloaded"
+    },
+    {
+      "name": "RegionalProduct",
+      "description": "Regional GDP",
+      "geographies": 400,
+      "frequencies": [
+        "A"
+      ],
+      "year_range": "1997-2024",
+      "local_path": "regional/product/",
+      "estimated_size_mb": 75,
+      "priority": 2,
+      "status": "not_downloaded"
+    },
+    {
+      "name": "GDPbyIndustry",
+      "description": "GDP by Industry",
+      "industries": 104,
+      "frequencies": [
+        "A",
+        "Q"
+      ],
+      "year_range": "1947-2024",
+      "local_path": "industry/gdp_by_industry/",
+      "estimated_size_mb": 40,
+      "priority": 1,
+      "status": "not_downloaded"
+    },
+    {
+      "name": "ITA",
+      "description": "International Transactions",
+      "indicators": 879,
+      "countries": 131,
+      "frequencies": [
+        "A",
+        "Q",
+        "QSA"
+      ],
+      "year_range": "1960-2024",
+      "local_path": "international/transactions/",
+      "estimated_size_mb": 150,
+      "priority": 4,
+      "status": "not_downloaded"
+    },
+    {
+      "name": "IIP",
+      "description": "International Investment Position",
+      "components": 100,
+      "frequencies": [
+        "A",
+        "Q"
+      ],
+      "year_range": "1976-2024",
+      "local_path": "international/investment_position/",
+      "estimated_size_mb": 40,
+      "priority": 4,
+      "status": "not_downloaded"
+    },
+    {
+      "name": "FixedAssets",
+      "description": "Fixed Assets",
+      "tables": 109,
+      "frequencies": [
+        "A"
+      ],
+      "year_range": "1925-2024",
+      "local_path": "national/fixed_assets/",
+      "estimated_size_mb": 75,
+      "priority": 3,
+      "status": "not_downloaded"
+    },
+    {
+      "name": "InputOutput",
+      "description": "Input-Output Tables",
+      "tables": 15,
+      "frequencies": [
+        "Benchmark"
+      ],
+      "year_range": "1997-2024",
+      "local_path": "industry/input_output/",
+      "estimated_size_mb": 75,
+      "priority": 5,
+      "status": "not_downloaded"
+    },
+    {
+      "name": "MNE",
+      "description": "Multinational Enterprises",
+      "countries": 100,
+      "industries": 40,
+      "frequencies": [
+        "A"
+      ],
+      "year_range": "1999-2024",
+      "local_path": "international/mne/",
+      "estimated_size_mb": 75,
+      "priority": 5,
+      "status": "not_downloaded"
+    }
+  ]
+}

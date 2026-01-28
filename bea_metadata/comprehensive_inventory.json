@@ -1,0 +1,109 @@
+{
+  "crawl_date": "2026-01-27T21:46:12.972734",
+  "datasets": {},
+  "nipa_sample": [
+    {
+      "TableName": "Unknown",
+      "Description": "No description"
+    },
+    {
+      "TableName": "Unknown",
+      "Description": "No description"
+    },
+    {
+      "TableName": "Unknown",
+      "Description": "No description"
+    },
+    {
+      "TableName": "Unknown",
+      "Description": "No description"
+    },
+    {
+      "TableName": "Unknown",
+      "Description": "No description"
+    },
+    {
+      "TableName": "Unknown",
+      "Description": "No description"
+    },
+    {
+      "TableName": "Unknown",
+      "Description": "No description"
+    },
+    {
+      "TableName": "Unknown",
+      "Description": "No description"
+    },
+    {
+      "TableName": "Unknown",
+      "Description": "No description"
+    },
+    {
+      "TableName": "Unknown",
+      "Description": "No description"
+    }
+  ],
+  "volume_estimates": {
+    "NIPA": {
+      "tables": "~300 tables",
+      "frequencies": "3 (Annual, Quarterly, Monthly)",
+      "years": "1929-2024 (~95 years)",
+      "estimated_records": "~100,000+",
+      "size_estimate": "50-100 MB"
+    },
+    "RegionalIncome": {
+      "geographies": "~3,200 (states, counties, metros)",
+      "years": "1969-2024 (~55 years)",
+      "estimated_records": "~500,000+",
+      "size_estimate": "100-200 MB"
+    },
+    "RegionalProduct": {
+      "geographies": "~400 (states, metros)",
+      "industries": "~70 sectors",
+      "years": "1997-2024 (~27 years)",
+      "estimated_records": "~200,000+",
+      "size_estimate": "50-100 MB"
+    },
+    "GDPbyIndustry": {
+      "industries": "~70 sectors",
+      "frequencies": "2 (Annual, Quarterly)",
+      "years": "1947-2024 (~77 years)",
+      "estimated_records": "~50,000+",
+      "size_estimate": "25-50 MB"
+    },
+    "ITA": {
+      "indicators": "~100 indicators",
+      "countries": "~200 countries/regions",
+      "frequencies": "2 (Annual, Quarterly)",
+      "years": "1960-2024 (~64 years)",
+      "estimated_records": "~500,000+",
+      "size_estimate": "100-200 MB"
+    },
+    "IIP": {
+      "components": "~100 components",
+      "years": "1976-2024 (~48 years)",
+      "estimated_records": "~50,000+",
+      "size_estimate": "25-50 MB"
+    },
+    "InputOutput": {
+      "tables": "~15 major tables",
+      "industries": "~70 sectors",
+      "years": "1997-2024 (5-year intervals)",
+      "estimated_records": "~100,000+",
+      "size_estimate": "50-100 MB"
+    },
+    "FixedAssets": {
+      "asset_types": "~100 categories",
+      "years": "1925-2024 (~99 years)",
+      "estimated_records": "~100,000+",
+      "size_estimate": "50-100 MB"
+    },
+    "MNE": {
+      "countries": "~100 countries",
+      "industries": "~40 sectors",
+      "years": "1999-2024 (~25 years)",
+      "estimated_records": "~100,000+",
+      "size_estimate": "50-100 MB"
+    }
+  }
+}

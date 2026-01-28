@@ -1,0 +1,32 @@
+# BEA Data Directory - Git Ignore
+
+# Large data files
+*.parquet
+*.csv
+*.h5
+*.feather
+
+# Raw API responses
+raw/
+
+# Backups
+backups/
+*.tar.gz
+*.zip
+
+# Logs
+logs/
+*.log
+
+# Temporary files
+*.tmp
+.DS_Store
+
+# Keep structure
+!.gitkeep
+!README.md
+
+# Keep metadata
+!metadata/datasets_catalog.json
+!metadata/last_update.json
+!metadata/download_progress.json

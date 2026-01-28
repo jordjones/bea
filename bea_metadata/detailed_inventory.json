@@ -1,0 +1,159 @@
+{
+  "total_datasets": 13,
+  "estimated_total_size_gb": 1.0,
+  "data_structures": {
+    "nipa": {
+      "sample_table": "T10105",
+      "columns": [
+        "TableName",
+        "SeriesCode",
+        "LineNumber",
+        "LineDescription",
+        "TimePeriod",
+        "METRIC_NAME",
+        "CL_UNIT",
+        "UNIT_MULT",
+        "DataValue",
+        "NoteRef"
+      ],
+      "frequency_analysis": {
+        "A": 52,
+        "Q": 208,
+        "M": 0
+      }
+    },
+    "regional": {},
+    "international": {
+      "dataset": "ITA",
+      "columns": [
+        "Indicator",
+        "AreaOrCountry",
+        "Frequency",
+        "Year",
+        "TimeSeriesId",
+        "TimeSeriesDescription",
+        "TimePeriod",
+        "CL_UNIT",
+        "UNIT_MULT",
+        "DataValue",
+        "NoteRef"
+      ],
+      "sample_size": 1
+    }
+  },
+  "catalog": {
+    "NIPA": {
+      "table_count": 251,
+      "frequencies": [
+        "A",
+        "Q",
+        "M"
+      ],
+      "year_range": "1929-2024",
+      "tables": [
+        {
+          "table_id": "",
+          "description": ""
+        },
+        {
+          "table_id": "",
+          "description": ""
+        },
+        {
+          "table_id": "",
+          "description": ""
+        },
+        {
+          "table_id": "",
+          "description": ""
+        },
+        {
+          "table_id": "",
+          "description": ""
+        },
+        {
+          "table_id": "",
+          "description": ""
+        },
+        {
+          "table_id": "",
+          "description": ""
+        },
+        {
+          "table_id": "",
+          "description": ""
+        },
+        {
+          "table_id": "",
+          "description": ""
+        },
+        {
+          "table_id": "",
+          "description": ""
+        },
+        {
+          "table_id": "",
+          "description": ""
+        },
+        {
+          "table_id": "",
+          "description": ""
+        },
+        {
+          "table_id": "",
+          "description": ""
+        },
+        {
+          "table_id": "",
+          "description": ""
+        },
+        {
+          "table_id": "",
+          "description": ""
+        },
+        {
+          "table_id": "",
+          "description": ""
+        },
+        {
+          "table_id": "",
+          "description": ""
+        },
+        {
+          "table_id": "",
+          "description": ""
+        },
+        {
+          "table_id": "",
+          "description": ""
+        },
+        {
+          "table_id": "",
+          "description": ""
+        }
+      ]
+    },
+    "GDPbyIndustry": {
+      "industry_count": 104,
+      "frequencies": [
+        "A",
+        "Q"
+      ],
+      "year_range": "1947-2024"
+    },
+    "ITA": {
+      "indicator_count": 879,
+      "area_count": 131,
+      "frequencies": [
+        "A",
+        "Q",
+        "QSA"
+      ],
+      "year_range": "1960-2024"
+    },
+    "FixedAssets": {
+      "table_count": 109,
+      "year_range": "1925-2024"
+    }
+  }
+}

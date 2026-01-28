@@ -1,0 +1,28 @@
+
+================================================================================
+BEA API COMPREHENSIVE CRAWLER
+Started: 2026-01-27 21:45:43
+================================================================================
+================================================================================
+STEP 1: Retrieving All Datasets
+================================================================================
+
+Found 13 datasets
+
+
+================================================================================
+DETAILED CRAWL: NIPA Dataset
+================================================================================
+Traceback (most recent call last):
+  File "/Users/jordanjones/Documents/GitHub/bea/crawl_bea_metadata.py", line 285, in <module>
+    report = main()
+             ^^^^^^
+  File "/Users/jordanjones/Documents/GitHub/bea/crawl_bea_metadata.py", line 258, in main
+    nipa_inventory = crawl_nipa_tables()
+                     ^^^^^^^^^^^^^^^^^^^
+  File "/Users/jordanjones/Documents/GitHub/bea/crawl_bea_metadata.py", line 67, in crawl_nipa_tables
+    if tables and isinstance(tables, list):
+       ^^^^^^
+  File "/opt/anaconda3/lib/python3.12/site-packages/pandas/core/generic.py", line 1577, in __nonzero__
+    raise ValueError(
+ValueError: The truth value of a DataFrame is ambiguous. Use a.empty, a.bool(), a.item(), a.any() or a.all().
