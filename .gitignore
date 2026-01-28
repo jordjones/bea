@@ -1,6 +1,7 @@
 # API Keys and Secrets
 .env
 .env.local
+.Renviron
 *.key
 api_key.txt
 secrets.json
@@ -62,6 +63,7 @@ logs/
 # Cache
 .cache/
 *.cache
+beaapi_data/
 
 # OS
 Thumbs.db
