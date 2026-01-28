@@ -1,0 +1,411 @@
+{
+  "enumeration_date": "2026-01-27T22:06:23.096841",
+  "total_files_estimated": 0,
+  "total_requests_made": 2,
+  "inventory": {
+    "NIPA": {
+      "dataset": "NIPA",
+      "total_tables": 251,
+      "tables": [
+        {
+          "table_id": "",
+          "description": "",
+          "frequencies": {
+            "A": {
+              "available": false,
+              "error": "Error retrieving NIPA data. ErrorDetail: {'Descrip"
+            },
+            "Q": {
+              "available": false,
+              "error": "Error retrieving NIPA data. ErrorDetail: {'Descrip"
+            },
+            "M": {
+              "available": false,
+              "error": "Error retrieving NIPA data. ErrorDetail: {'Descrip"
+            }
+          },
+          "year_ranges": {}
+        },
+        {
+          "table_id": "",
+          "description": "",
+          "frequencies": {
+            "A": {
+              "available": false,
+              "error": "Error retrieving NIPA data. ErrorDetail: {'Descrip"
+            },
+            "Q": {
+              "available": false,
+              "error": "Error retrieving NIPA data. ErrorDetail: {'Descrip"
+            },
+            "M": {
+              "available": false,
+              "error": "Error retrieving NIPA data. ErrorDetail: {'Descrip"
+            }
+          },
+          "year_ranges": {}
+        },
+        {
+          "table_id": "",
+          "description": "",
+          "frequencies": {
+            "A": {
+              "available": false,
+              "error": "Error retrieving NIPA data. ErrorDetail: {'Descrip"
+            },
+            "Q": {
+              "available": false,
+              "error": "Error retrieving NIPA data. ErrorDetail: {'Descrip"
+            },
+            "M": {
+              "available": false,
+              "error": "Error retrieving NIPA data. ErrorDetail: {'Descrip"
+            }
+          },
+          "year_ranges": {}
+        },
+        {
+          "table_id": "",
+          "description": "",
+          "frequencies": {
+            "A": {
+              "available": false,
+              "error": "Error retrieving NIPA data. ErrorDetail: {'Descrip"
+            },
+            "Q": {
+              "available": false,
+              "error": "Error retrieving NIPA data. ErrorDetail: {'Descrip"
+            },
+            "M": {
+              "available": false,
+              "error": "Error retrieving NIPA data. ErrorDetail: {'Descrip"
+            }
+          },
+          "year_ranges": {}
+        },
+        {
+          "table_id": "",
+          "description": "",
+          "frequencies": {
+            "A": {
+              "available": false,
+              "error": "Error retrieving NIPA data. ErrorDetail: {'Descrip"
+            },
+            "Q": {
+              "available": false,
+              "error": "Error retrieving NIPA data. ErrorDetail: {'Descrip"
+            },
+            "M": {
+              "available": false,
+              "error": "Error retrieving NIPA data. ErrorDetail: {'Descrip"
+            }
+          },
+          "year_ranges": {}
+        },
+        {
+          "table_id": "",
+          "description": "",
+          "frequencies": {
+            "A": {
+              "available": false,
+              "error": "Error retrieving NIPA data. ErrorDetail: {'Descrip"
+            },
+            "Q": {
+              "available": false,
+              "error": "Error retrieving NIPA data. ErrorDetail: {'Descrip"
+            },
+            "M": {
+              "available": false,
+              "error": "Error retrieving NIPA data. ErrorDetail: {'Descrip"
+            }
+          },
+          "year_ranges": {}
+        },
+        {
+          "table_id": "",
+          "description": "",
+          "frequencies": {
+            "A": {
+              "available": false,
+              "error": "Error retrieving NIPA data. ErrorDetail: {'Descrip"
+            },
+            "Q": {
+              "available": false,
+              "error": "Error retrieving NIPA data. ErrorDetail: {'Descrip"
+            },
+            "M": {
+              "available": false,
+              "error": "Error retrieving NIPA data. ErrorDetail: {'Descrip"
+            }
+          },
+          "year_ranges": {}
+        },
+        {
+          "table_id": "",
+          "description": "",
+          "frequencies": {
+            "A": {
+              "available": false,
+              "error": "Error retrieving NIPA data. ErrorDetail: {'Descrip"
+            },
+            "Q": {
+              "available": false,
+              "error": "Error retrieving NIPA data. ErrorDetail: {'Descrip"
+            },
+            "M": {
+              "available": false,
+              "error": "Error retrieving NIPA data. ErrorDetail: {'Descrip"
+            }
+          },
+          "year_ranges": {}
+        },
+        {
+          "table_id": "",
+          "description": "",
+          "frequencies": {
+            "A": {
+              "available": false,
+              "error": "Error retrieving NIPA data. ErrorDetail: {'Descrip"
+            },
+            "Q": {
+              "available": false,
+              "error": "Error retrieving NIPA data. ErrorDetail: {'Descrip"
+            },
+            "M": {
+              "available": false,
+              "error": "Error retrieving NIPA data. ErrorDetail: {'Descrip"
+            }
+          },
+          "year_ranges": {}
+        },
+        {
+          "table_id": "",
+          "description": "",
+          "frequencies": {
+            "A": {
+              "available": false,
+              "error": "Error retrieving NIPA data. ErrorDetail: {'Descrip"
+            },
+            "Q": {
+              "available": false,
+              "error": "Error retrieving NIPA data. ErrorDetail: {'Descrip"
+            },
+            "M": {
+              "available": false,
+              "error": "Error retrieving NIPA data. ErrorDetail: {'Descrip"
+            }
+          },
+          "year_ranges": {}
+        },
+        {
+          "table_id": "",
+          "description": "",
+          "frequencies": {
+            "A": {
+              "available": false,
+              "error": "'int' object is not iterable"
+            },
+            "Q": {
+              "available": false,
+              "error": "'int' object is not iterable"
+            },
+            "M": {
+              "available": false,
+              "error": "'int' object is not iterable"
+            }
+          },
+          "year_ranges": {}
+        },
+        {
+          "table_id": "",
+          "description": "",
+          "frequencies": {
+            "A": {
+              "available": false,
+              "error": "'int' object is not iterable"
+            },
+            "Q": {
+              "available": false,
+              "error": "'int' object is not iterable"
+            },
+            "M": {
+              "available": false,
+              "error": "'int' object is not iterable"
+            }
+          },
+          "year_ranges": {}
+        },
+        {
+          "table_id": "",
+          "description": "",
+          "frequencies": {
+            "A": {
+              "available": false,
+              "error": "'int' object is not iterable"
+            },
+            "Q": {
+              "available": false,
+              "error": "'int' object is not iterable"
+            },
+            "M": {
+              "available": false,
+              "error": "'int' object is not iterable"
+            }
+          },
+          "year_ranges": {}
+        },
+        {
+          "table_id": "",
+          "description": "",
+          "frequencies": {
+            "A": {
+              "available": false,
+              "error": "'int' object is not iterable"
+            },
+            "Q": {
+              "available": false,
+              "error": "'int' object is not iterable"
+            },
+            "M": {
+              "available": false,
+              "error": "'int' object is not iterable"
+            }
+          },
+          "year_ranges": {}
+        },
+        {
+          "table_id": "",
+          "description": "",
+          "frequencies": {
+            "A": {
+              "available": false,
+              "error": "'int' object is not iterable"
+            },
+            "Q": {
+              "available": false,
+              "error": "'int' object is not iterable"
+            },
+            "M": {
+              "available": false,
+              "error": "'int' object is not iterable"
+            }
+          },
+          "year_ranges": {}
+        },
+        {
+          "table_id": "",
+          "description": "",
+          "frequencies": {
+            "A": {
+              "available": false,
+              "error": "'int' object is not iterable"
+            },
+            "Q": {
+              "available": false,
+              "error": "'int' object is not iterable"
+            },
+            "M": {
+              "available": false,
+              "error": "'int' object is not iterable"
+            }
+          },
+          "year_ranges": {}
+        },
+        {
+          "table_id": "",
+          "description": "",
+          "frequencies": {
+            "A": {
+              "available": false,
+              "error": "'int' object is not iterable"
+            },
+            "Q": {
+              "available": false,
+              "error": "'int' object is not iterable"
+            },
+            "M": {
+              "available": false,
+              "error": "'int' object is not iterable"
+            }
+          },
+          "year_ranges": {}
+        },
+        {
+          "table_id": "",
+          "description": "",
+          "frequencies": {
+            "A": {
+              "available": false,
+              "error": "'int' object is not iterable"
+            },
+            "Q": {
+              "available": false,
+              "error": "'int' object is not iterable"
+            },
+            "M": {
+              "available": false,
+              "error": "'int' object is not iterable"
+            }
+          },
+          "year_ranges": {}
+        },
+        {
+          "table_id": "",
+          "description": "",
+          "frequencies": {
+            "A": {
+              "available": false,
+              "error": "'int' object is not iterable"
+            },
+            "Q": {
+              "available": false,
+              "error": "'int' object is not iterable"
+            },
+            "M": {
+              "available": false,
+              "error": "'int' object is not iterable"
+            }
+          },
+          "year_ranges": {}
+        },
+        {
+          "table_id": "",
+          "description": "",
+          "frequencies": {
+            "A": {
+              "available": false,
+              "error": "'int' object is not iterable"
+            },
+            "Q": {
+              "available": false,
+              "error": "'int' object is not iterable"
+            },
+            "M": {
+              "available": false,
+              "error": "'int' object is not iterable"
+            }
+          },
+          "year_ranges": {}
+        }
+      ],
+      "files": [],
+      "estimated_total_files": 0
+    },
+    "RegionalProduct": {
+      "dataset": "RegionalProduct",
+      "files": []
+    },
+    "GDPbyIndustry": {
+      "dataset": "GDPbyIndustry",
+      "files": []
+    },
+    "ITA": {
+      "dataset": "ITA",
+      "files": []
+    },
+    "FixedAssets": {
+      "dataset": "FixedAssets",
+      "files": []
+    }
+  }
+}
