@@ -1,0 +1,863 @@
+{
+  "report_date": "2026-01-27T22:33:54.545730",
+  "total_files_target": 7138,
+  "total_files_downloaded": 157,
+  "completion_percentage": 2.199495657046792,
+  "total_api_requests": 1,
+  "files": [
+    {
+      "path": "industry/gdp_by_industry/quarterly/all_industries_2023-2024_Q.parquet",
+      "size_bytes": 86197,
+      "size_kb": 84.18
+    },
+    {
+      "path": "national/nipa/annual/T10406_all_years_A.parquet",
+      "size_bytes": 13083,
+      "size_kb": 12.78
+    },
+    {
+      "path": "national/nipa/annual/T10405_all_years_A.parquet",
+      "size_bytes": 12994,
+      "size_kb": 12.69
+    },
+    {
+      "path": "national/nipa/annual/T30300_all_years_A.parquet",
+      "size_bytes": 29926,
+      "size_kb": 29.22
+    },
+    {
+      "path": "national/nipa/annual/T11000_all_years_A.parquet",
+      "size_bytes": 23255,
+      "size_kb": 22.71
+    },
+    {
+      "path": "national/nipa/annual/T10404_all_years_A.parquet",
+      "size_bytes": 12789,
+      "size_kb": 12.49
+    },
+    {
+      "path": "national/nipa/annual/T20408_all_years_A.parquet",
+      "size_bytes": 26312,
+      "size_kb": 25.7
+    },
+    {
+      "path": "national/nipa/annual/T10403_all_years_A.parquet",
+      "size_bytes": 12504,
+      "size_kb": 12.21
+    },
+    {
+      "path": "national/nipa/annual/T10607_all_years_A.parquet",
+      "size_bytes": 18665,
+      "size_kb": 18.23
+    },
+    {
+      "path": "national/nipa/annual/T11200_all_years_A.parquet",
+      "size_bytes": 34408,
+      "size_kb": 33.6
+    },
+    {
+      "path": "national/nipa/annual/T10604_all_years_A.parquet",
+      "size_bytes": 46688,
+      "size_kb": 45.59
+    },
+    {
+      "path": "national/nipa/annual/T30100_all_years_A.parquet",
+      "size_bytes": 31220,
+      "size_kb": 30.49
+    },
+    {
+      "path": "national/nipa/annual/T10401_all_years_A.parquet",
+      "size_bytes": 10975,
+      "size_kb": 10.72
+    },
+    {
+      "path": "national/nipa/annual/T10608_all_years_A.parquet",
+      "size_bytes": 18470,
+      "size_kb": 18.04
+    },
+    {
+      "path": "national/nipa/annual/T30700_all_years_A.parquet",
+      "size_bytes": 14691,
+      "size_kb": 14.35
+    },
+    {
+      "path": "national/nipa/annual/T10201_all_years_A.parquet",
+      "size_bytes": 11922,
+      "size_kb": 11.64
+    },
+    {
+      "path": "national/nipa/annual/T10806_all_years_A.parquet",
+      "size_bytes": 20179,
+      "size_kb": 19.71
+    },
+    {
+      "path": "national/nipa/annual/T11400_all_years_A.parquet",
+      "size_bytes": 35030,
+      "size_kb": 34.21
+    },
+    {
+      "path": "national/nipa/annual/T20401_all_years_A.parquet",
+      "size_bytes": 28761,
+      "size_kb": 28.09
+    },
+    {
+      "path": "national/nipa/annual/T10203_all_years_A.parquet",
+      "size_bytes": 17704,
+      "size_kb": 17.29
+    },
+    {
+      "path": "national/nipa/annual/T20402_all_years_A.parquet",
+      "size_bytes": 26584,
+      "size_kb": 25.96
+    },
+    {
+      "path": "national/nipa/annual/T20403_all_years_A.parquet",
+      "size_bytes": 81427,
+      "size_kb": 79.52
+    },
+    {
+      "path": "national/nipa/annual/T20200B_all_years_A.parquet",
+      "size_bytes": 8988,
+      "size_kb": 8.78
+    },
+    {
+      "path": "national/nipa/annual/T10202_all_years_A.parquet",
+      "size_bytes": 13538,
+      "size_kb": 13.22
+    },
+    {
+      "path": "national/nipa/annual/T10204_all_years_A.parquet",
+      "size_bytes": 17634,
+      "size_kb": 17.22
+    },
+    {
+      "path": "national/nipa/annual/T11600_all_years_A.parquet",
+      "size_bytes": 20077,
+      "size_kb": 19.61
+    },
+    {
+      "path": "national/nipa/annual/T20405_all_years_A.parquet",
+      "size_bytes": 73871,
+      "size_kb": 72.14
+    },
+    {
+      "path": "national/nipa/annual/T20404_all_years_A.parquet",
+      "size_bytes": 81105,
+      "size_kb": 79.2
+    },
+    {
+      "path": "national/nipa/annual/T10205_all_years_A.parquet",
+      "size_bytes": 19158,
+      "size_kb": 18.71
+    },
+    {
+      "path": "national/nipa/annual/T10803_all_years_A.parquet",
+      "size_bytes": 18722,
+      "size_kb": 18.28
+    },
+    {
+      "path": "national/nipa/annual/T30500_all_years_A.parquet",
+      "size_bytes": 25029,
+      "size_kb": 24.44
+    },
+    {
+      "path": "national/nipa/annual/T20407_all_years_A.parquet",
+      "size_bytes": 26532,
+      "size_kb": 25.91
+    },
+    {
+      "path": "national/nipa/annual/T10206_all_years_A.parquet",
+      "size_bytes": 16255,
+      "size_kb": 15.87
+    },
+    {
+      "path": "national/nipa/annual/T20406_all_years_A.parquet",
+      "size_bytes": 24536,
+      "size_kb": 23.96
+    },
+    {
+      "path": "national/nipa/annual/T10701_all_years_A.parquet",
+      "size_bytes": 12456,
+      "size_kb": 12.16
+    },
+    {
+      "path": "national/nipa/annual/T30200_all_years_A.parquet",
+      "size_bytes": 33322,
+      "size_kb": 32.54
+    },
+    {
+      "path": "national/nipa/annual/T20100_all_years_A.parquet",
+      "size_bytes": 35212,
+      "size_kb": 34.39
+    },
+    {
+      "path": "national/nipa/annual/T10505_all_years_A.parquet",
+      "size_bytes": 47273,
+      "size_kb": 46.17
+    },
+    {
+      "path": "national/nipa/annual/T20304_all_years_A.parquet",
+      "size_bytes": 27438,
+      "size_kb": 26.79
+    },
+    {
+      "path": "national/nipa/annual/T11100_all_years_A.parquet",
+      "size_bytes": 12815,
+      "size_kb": 12.51
+    },
+    {
+      "path": "national/nipa/annual/T20305_all_years_A.parquet",
+      "size_bytes": 27221,
+      "size_kb": 26.58
+    },
+    {
+      "path": "national/nipa/annual/T10504_all_years_A.parquet",
+      "size_bytes": 45992,
+      "size_kb": 44.91
+    },
+    {
+      "path": "national/nipa/annual/T20306_all_years_A.parquet",
+      "size_bytes": 12192,
+      "size_kb": 11.91
+    },
+    {
+      "path": "national/nipa/annual/T10703_all_years_A.parquet",
+      "size_bytes": 15667,
+      "size_kb": 15.3
+    },
+    {
+      "path": "national/nipa/annual/T10506_all_years_A.parquet",
+      "size_bytes": 16722,
+      "size_kb": 16.33
+    },
+    {
+      "path": "national/nipa/annual/T20307_all_years_A.parquet",
+      "size_bytes": 14058,
+      "size_kb": 13.73
+    },
+    {
+      "path": "national/nipa/annual/T20301_all_years_A.parquet",
+      "size_bytes": 14300,
+      "size_kb": 13.96
+    },
+    {
+      "path": "national/nipa/annual/T10109_all_years_A.parquet",
+      "size_bytes": 24115,
+      "size_kb": 23.55
+    },
+    {
+      "path": "national/nipa/annual/T11300_all_years_A.parquet",
+      "size_bytes": 45570,
+      "size_kb": 44.5
+    },
+    {
+      "path": "national/nipa/annual/T10110_all_years_A.parquet",
+      "size_bytes": 13185,
+      "size_kb": 12.88
+    },
+    {
+      "path": "national/nipa/annual/T10704_all_years_A.parquet",
+      "size_bytes": 15614,
+      "size_kb": 15.25
+    },
+    {
+      "path": "national/nipa/annual/T10501_all_years_A.parquet",
+      "size_bytes": 20152,
+      "size_kb": 19.68
+    },
+    {
+      "path": "national/nipa/annual/T10108_all_years_A.parquet",
+      "size_bytes": 13720,
+      "size_kb": 13.4
+    },
+    {
+      "path": "national/nipa/annual/T10705_all_years_A.parquet",
+      "size_bytes": 30919,
+      "size_kb": 30.19
+    },
+    {
+      "path": "national/nipa/annual/T10706_all_years_A.parquet",
+      "size_bytes": 18412,
+      "size_kb": 17.98
+    },
+    {
+      "path": "national/nipa/annual/T10502_all_years_A.parquet",
+      "size_bytes": 20444,
+      "size_kb": 19.96
+    },
+    {
+      "path": "national/nipa/annual/T20303_all_years_A.parquet",
+      "size_bytes": 27515,
+      "size_kb": 26.87
+    },
+    {
+      "path": "national/nipa/annual/T20302_all_years_A.parquet",
+      "size_bytes": 15549,
+      "size_kb": 15.18
+    },
+    {
+      "path": "national/nipa/annual/T10503_all_years_A.parquet",
+      "size_bytes": 45573,
+      "size_kb": 44.5
+    },
+    {
+      "path": "national/nipa/annual/T10905_all_years_A.parquet",
+      "size_bytes": 13966,
+      "size_kb": 13.64
+    },
+    {
+      "path": "national/nipa/annual/T10107_all_years_A.parquet",
+      "size_bytes": 13160,
+      "size_kb": 12.85
+    },
+    {
+      "path": "national/nipa/annual/T10303_all_years_A.parquet",
+      "size_bytes": 15018,
+      "size_kb": 14.67
+    },
+    {
+      "path": "national/nipa/annual/T10106_all_years_A.parquet",
+      "size_bytes": 18914,
+      "size_kb": 18.47
+    },
+    {
+      "path": "national/nipa/annual/T10904_all_years_A.parquet",
+      "size_bytes": 14290,
+      "size_kb": 13.96
+    },
+    {
+      "path": "national/nipa/annual/T20503_all_years_A.parquet",
+      "size_bytes": 88671,
+      "size_kb": 86.59
+    },
+    {
+      "path": "national/nipa/annual/T11706_all_years_A.parquet",
+      "size_bytes": 18609,
+      "size_kb": 18.17
+    },
+    {
+      "path": "national/nipa/annual/T11705_all_years_A.parquet",
+      "size_bytes": 16510,
+      "size_kb": 16.12
+    },
+    {
+      "path": "national/nipa/annual/T30600_all_years_A.parquet",
+      "size_bytes": 22235,
+      "size_kb": 21.71
+    },
+    {
+      "path": "national/nipa/annual/T10301_all_years_A.parquet",
+      "size_bytes": 10674,
+      "size_kb": 10.42
+    },
+    {
+      "path": "national/nipa/annual/T10105_all_years_A.parquet",
+      "size_bytes": 24577,
+      "size_kb": 24.0
+    },
+    {
+      "path": "national/nipa/annual/T10104_all_years_A.parquet",
+      "size_bytes": 23517,
+      "size_kb": 22.97
+    },
+    {
+      "path": "national/nipa/annual/T10906_all_years_A.parquet",
+      "size_bytes": 8735,
+      "size_kb": 8.53
+    },
+    {
+      "path": "national/nipa/annual/T11500_all_years_A.parquet",
+      "size_bytes": 10748,
+      "size_kb": 10.5
+    },
+    {
+      "path": "national/nipa/annual/T10306_all_years_A.parquet",
+      "size_bytes": 15534,
+      "size_kb": 15.17
+    },
+    {
+      "path": "national/nipa/annual/T10102_all_years_A.parquet",
+      "size_bytes": 14608,
+      "size_kb": 14.27
+    },
+    {
+      "path": "national/nipa/annual/T20506_all_years_A.parquet",
+      "size_bytes": 27545,
+      "size_kb": 26.9
+    },
+    {
+      "path": "national/nipa/annual/T10103_all_years_A.parquet",
+      "size_bytes": 23601,
+      "size_kb": 23.05
+    },
+    {
+      "path": "national/nipa/annual/T20308_all_years_A.parquet",
+      "size_bytes": 15388,
+      "size_kb": 15.03
+    },
+    {
+      "path": "national/nipa/annual/T10304_all_years_A.parquet",
+      "size_bytes": 14961,
+      "size_kb": 14.61
+    },
+    {
+      "path": "national/nipa/annual/T20505_all_years_A.parquet",
+      "size_bytes": 79220,
+      "size_kb": 77.36
+    },
+    {
+      "path": "national/nipa/annual/T10101_all_years_A.parquet",
+      "size_bytes": 13853,
+      "size_kb": 13.53
+    },
+    {
+      "path": "national/nipa/annual/T30400_all_years_A.parquet",
+      "size_bytes": 13824,
+      "size_kb": 13.5
+    },
+    {
+      "path": "national/nipa/annual/T10903_all_years_A.parquet",
+      "size_bytes": 14323,
+      "size_kb": 13.99
+    },
+    {
+      "path": "national/nipa/annual/T20504_all_years_A.parquet",
+      "size_bytes": 88550,
+      "size_kb": 86.47
+    },
+    {
+      "path": "national/nipa/annual/T11701_all_years_A.parquet",
+      "size_bytes": 11482,
+      "size_kb": 11.21
+    },
+    {
+      "path": "national/nipa/annual/T10305_all_years_A.parquet",
+      "size_bytes": 14766,
+      "size_kb": 14.42
+    },
+    {
+      "path": "national/nipa/quarterly/T11701_all_years_Q.parquet",
+      "size_bytes": 17787,
+      "size_kb": 17.37
+    },
+    {
+      "path": "national/nipa/quarterly/T10305_all_years_Q.parquet",
+      "size_bytes": 34910,
+      "size_kb": 34.09
+    },
+    {
+      "path": "national/nipa/quarterly/T10101_all_years_Q.parquet",
+      "size_bytes": 24460,
+      "size_kb": 23.89
+    },
+    {
+      "path": "national/nipa/quarterly/T10304_all_years_Q.parquet",
+      "size_bytes": 34449,
+      "size_kb": 33.64
+    },
+    {
+      "path": "national/nipa/quarterly/T20311_all_years_Q.parquet",
+      "size_bytes": 29250,
+      "size_kb": 28.56
+    },
+    {
+      "path": "national/nipa/quarterly/T20308_all_years_Q.parquet",
+      "size_bytes": 25700,
+      "size_kb": 25.1
+    },
+    {
+      "path": "national/nipa/quarterly/T10103_all_years_Q.parquet",
+      "size_bytes": 61918,
+      "size_kb": 60.47
+    },
+    {
+      "path": "national/nipa/quarterly/T10102_all_years_Q.parquet",
+      "size_bytes": 25318,
+      "size_kb": 24.72
+    },
+    {
+      "path": "national/nipa/quarterly/T10306_all_years_Q.parquet",
+      "size_bytes": 36756,
+      "size_kb": 35.89
+    },
+    {
+      "path": "national/nipa/quarterly/T10104_all_years_Q.parquet",
+      "size_bytes": 61808,
+      "size_kb": 60.36
+    },
+    {
+      "path": "national/nipa/quarterly/T11500_all_years_Q.parquet",
+      "size_bytes": 18090,
+      "size_kb": 17.67
+    },
+    {
+      "path": "national/nipa/quarterly/T10105_all_years_Q.parquet",
+      "size_bytes": 66965,
+      "size_kb": 65.4
+    },
+    {
+      "path": "national/nipa/quarterly/T11705_all_years_Q.parquet",
+      "size_bytes": 41013,
+      "size_kb": 40.05
+    },
+    {
+      "path": "national/nipa/quarterly/T10301_all_years_Q.parquet",
+      "size_bytes": 16234,
+      "size_kb": 15.85
+    },
+    {
+      "path": "national/nipa/quarterly/T11706_all_years_Q.parquet",
+      "size_bytes": 48415,
+      "size_kb": 47.28
+    },
+    {
+      "path": "national/nipa/quarterly/T10106_all_years_Q.parquet",
+      "size_bytes": 44568,
+      "size_kb": 43.52
+    },
+    {
+      "path": "national/nipa/quarterly/T10303_all_years_Q.parquet",
+      "size_bytes": 34487,
+      "size_kb": 33.68
+    },
+    {
+      "path": "national/nipa/quarterly/T10107_all_years_Q.parquet",
+      "size_bytes": 22463,
+      "size_kb": 21.94
+    },
+    {
+      "path": "national/nipa/quarterly/T20302_all_years_Q.parquet",
+      "size_bytes": 26486,
+      "size_kb": 25.87
+    },
+    {
+      "path": "national/nipa/quarterly/T10503_all_years_Q.parquet",
+      "size_bytes": 129552,
+      "size_kb": 126.52
+    },
+    {
+      "path": "national/nipa/quarterly/T10502_all_years_Q.parquet",
+      "size_bytes": 41363,
+      "size_kb": 40.39
+    },
+    {
+      "path": "national/nipa/quarterly/T20303_all_years_Q.parquet",
+      "size_bytes": 71959,
+      "size_kb": 70.27
+    },
+    {
+      "path": "national/nipa/quarterly/T10706_all_years_Q.parquet",
+      "size_bytes": 47268,
+      "size_kb": 46.16
+    },
+    {
+      "path": "national/nipa/quarterly/T10705_all_years_Q.parquet",
+      "size_bytes": 88278,
+      "size_kb": 86.21
+    },
+    {
+      "path": "national/nipa/quarterly/T10111_all_years_Q.parquet",
+      "size_bytes": 31114,
+      "size_kb": 30.38
+    },
+    {
+      "path": "national/nipa/quarterly/T10501_all_years_Q.parquet",
+      "size_bytes": 43752,
+      "size_kb": 42.73
+    },
+    {
+      "path": "national/nipa/quarterly/T10108_all_years_Q.parquet",
+      "size_bytes": 24051,
+      "size_kb": 23.49
+    },
+    {
+      "path": "national/nipa/quarterly/T10110_all_years_Q.parquet",
+      "size_bytes": 24544,
+      "size_kb": 23.97
+    },
+    {
+      "path": "national/nipa/quarterly/T10704_all_years_Q.parquet",
+      "size_bytes": 36432,
+      "size_kb": 35.58
+    },
+    {
+      "path": "national/nipa/quarterly/T20301_all_years_Q.parquet",
+      "size_bytes": 25379,
+      "size_kb": 24.78
+    },
+    {
+      "path": "national/nipa/quarterly/T10109_all_years_Q.parquet",
+      "size_bytes": 63680,
+      "size_kb": 62.19
+    },
+    {
+      "path": "national/nipa/quarterly/T10506_all_years_Q.parquet",
+      "size_bytes": 41965,
+      "size_kb": 40.98
+    },
+    {
+      "path": "national/nipa/quarterly/T20307_all_years_Q.parquet",
+      "size_bytes": 24049,
+      "size_kb": 23.49
+    },
+    {
+      "path": "national/nipa/quarterly/T10703_all_years_Q.parquet",
+      "size_bytes": 36684,
+      "size_kb": 35.82
+    },
+    {
+      "path": "national/nipa/quarterly/T20306_all_years_Q.parquet",
+      "size_bytes": 25314,
+      "size_kb": 24.72
+    },
+    {
+      "path": "national/nipa/quarterly/T20305_all_years_Q.parquet",
+      "size_bytes": 73089,
+      "size_kb": 71.38
+    },
+    {
+      "path": "national/nipa/quarterly/T10504_all_years_Q.parquet",
+      "size_bytes": 135368,
+      "size_kb": 132.2
+    },
+    {
+      "path": "national/nipa/quarterly/T10505_all_years_Q.parquet",
+      "size_bytes": 142232,
+      "size_kb": 138.9
+    },
+    {
+      "path": "national/nipa/quarterly/T20304_all_years_Q.parquet",
+      "size_bytes": 74756,
+      "size_kb": 73.0
+    },
+    {
+      "path": "national/nipa/quarterly/T10701_all_years_Q.parquet",
+      "size_bytes": 20717,
+      "size_kb": 20.23
+    },
+    {
+      "path": "national/nipa/quarterly/T30200_all_years_Q.parquet",
+      "size_bytes": 95818,
+      "size_kb": 93.57
+    },
+    {
+      "path": "national/nipa/quarterly/T20100_all_years_Q.parquet",
+      "size_bytes": 100037,
+      "size_kb": 97.69
+    },
+    {
+      "path": "national/nipa/quarterly/T20406_all_years_Q.parquet",
+      "size_bytes": 68806,
+      "size_kb": 67.19
+    },
+    {
+      "path": "national/nipa/quarterly/T20407_all_years_Q.parquet",
+      "size_bytes": 58305,
+      "size_kb": 56.94
+    },
+    {
+      "path": "national/nipa/quarterly/T10206_all_years_Q.parquet",
+      "size_bytes": 40990,
+      "size_kb": 40.03
+    },
+    {
+      "path": "national/nipa/quarterly/T10803_all_years_Q.parquet",
+      "size_bytes": 44813,
+      "size_kb": 43.76
+    },
+    {
+      "path": "national/nipa/quarterly/T20404_all_years_Q.parquet",
+      "size_bytes": 214998,
+      "size_kb": 209.96
+    },
+    {
+      "path": "national/nipa/quarterly/T10205_all_years_Q.parquet",
+      "size_bytes": 51355,
+      "size_kb": 50.15
+    },
+    {
+      "path": "national/nipa/quarterly/T10204_all_years_Q.parquet",
+      "size_bytes": 45233,
+      "size_kb": 44.17
+    },
+    {
+      "path": "national/nipa/quarterly/T20405_all_years_Q.parquet",
+      "size_bytes": 206925,
+      "size_kb": 202.08
+    },
+    {
+      "path": "national/nipa/quarterly/T20403_all_years_Q.parquet",
+      "size_bytes": 213041,
+      "size_kb": 208.05
+    },
+    {
+      "path": "national/nipa/quarterly/T20200B_all_years_Q.parquet",
+      "size_bytes": 13647,
+      "size_kb": 13.33
+    },
+    {
+      "path": "national/nipa/quarterly/T10202_all_years_Q.parquet",
+      "size_bytes": 23772,
+      "size_kb": 23.21
+    },
+    {
+      "path": "national/nipa/quarterly/T10203_all_years_Q.parquet",
+      "size_bytes": 44397,
+      "size_kb": 43.36
+    },
+    {
+      "path": "national/nipa/quarterly/T20402_all_years_Q.parquet",
+      "size_bytes": 57108,
+      "size_kb": 55.77
+    },
+    {
+      "path": "national/nipa/quarterly/T20401_all_years_Q.parquet",
+      "size_bytes": 63366,
+      "size_kb": 61.88
+    },
+    {
+      "path": "national/nipa/quarterly/T10806_all_years_Q.parquet",
+      "size_bytes": 51530,
+      "size_kb": 50.32
+    },
+    {
+      "path": "national/nipa/quarterly/T11400_all_years_Q.parquet",
+      "size_bytes": 102441,
+      "size_kb": 100.04
+    },
+    {
+      "path": "national/nipa/quarterly/T10608_all_years_Q.parquet",
+      "size_bytes": 38067,
+      "size_kb": 37.17
+    },
+    {
+      "path": "national/nipa/quarterly/T10201_all_years_Q.parquet",
+      "size_bytes": 19884,
+      "size_kb": 19.42
+    },
+    {
+      "path": "national/nipa/quarterly/T30100_all_years_Q.parquet",
+      "size_bytes": 91085,
+      "size_kb": 88.95
+    },
+    {
+      "path": "national/nipa/quarterly/T10401_all_years_Q.parquet",
+      "size_bytes": 15961,
+      "size_kb": 15.59
+    },
+    {
+      "path": "national/nipa/quarterly/T11200_all_years_Q.parquet",
+      "size_bytes": 99237,
+      "size_kb": 96.91
+    },
+    {
+      "path": "national/nipa/quarterly/T10604_all_years_Q.parquet",
+      "size_bytes": 138651,
+      "size_kb": 135.4
+    },
+    {
+      "path": "national/nipa/quarterly/T10607_all_years_Q.parquet",
+      "size_bytes": 40040,
+      "size_kb": 39.1
+    },
+    {
+      "path": "national/nipa/quarterly/T10403_all_years_Q.parquet",
+      "size_bytes": 25903,
+      "size_kb": 25.3
+    },
+    {
+      "path": "national/nipa/quarterly/T20408_all_years_Q.parquet",
+      "size_bytes": 55755,
+      "size_kb": 54.45
+    },
+    {
+      "path": "national/nipa/quarterly/T11000_all_years_Q.parquet",
+      "size_bytes": 61108,
+      "size_kb": 59.68
+    },
+    {
+      "path": "national/nipa/quarterly/T10404_all_years_Q.parquet",
+      "size_bytes": 28195,
+      "size_kb": 27.53
+    },
+    {
+      "path": "national/nipa/quarterly/T30300_all_years_Q.parquet",
+      "size_bytes": 84070,
+      "size_kb": 82.1
+    },
+    {
+      "path": "national/nipa/quarterly/T10405_all_years_Q.parquet",
+      "size_bytes": 29000,
+      "size_kb": 28.32
+    },
+    {
+      "path": "national/nipa/quarterly/T10406_all_years_Q.parquet",
+      "size_bytes": 29066,
+      "size_kb": 28.38
+    },
+    {
+      "path": "national/nipa/annual/gdp/T10105_X_A.parquet",
+      "size_bytes": 24577,
+      "size_kb": 24.0
+    },
+    {
+      "path": "national/nipa/quarterly/gdp/T10105_2014-2015-2016-2017-2018-2019-2020-2021-2022-2023-2024_Q.parquet",
+      "size_bytes": 15660,
+      "size_kb": 15.29
+    },
+    {
+      "path": "national/nipa/quarterly/gdp/T10103_2020-2024_Q.parquet",
+      "size_bytes": 11165,
+      "size_kb": 10.9
+    },
+    {
+      "path": "national/nipa/quarterly/gdp/T10102_2020-2024_Q.parquet",
+      "size_bytes": 9998,
+      "size_kb": 9.76
+    },
+    {
+      "path": "national/nipa/quarterly/gdp/T10101_2014-2015-2016-2017-2018-2019-2020-2021-2022-2023-2024_Q.parquet",
+      "size_bytes": 10689,
+      "size_kb": 10.44
+    },
+    {
+      "path": "national/nipa/quarterly/gdp/T10106_2014-2015-2016-2017-2018-2019-2020-2021-2022-2023-2024_Q.parquet",
+      "size_bytes": 15944,
+      "size_kb": 15.57
+    },
+    {
+      "path": "national/nipa/quarterly/gdp/T20100_2020-2024_Q.parquet",
+      "size_bytes": 14601,
+      "size_kb": 14.26
+    },
+    {
+      "path": "national/nipa/quarterly/gdp/T20305_2014-2015-2016-2017-2018-2019-2020-2021-2022-2023-2024_Q.parquet",
+      "size_bytes": 17640,
+      "size_kb": 17.23
+    },
+    {
+      "path": "international/transactions/annual/by_indicator/balgds_2020-2023_A.parquet",
+      "size_bytes": 7422,
+      "size_kb": 7.25
+    },
+    {
+      "path": "international/transactions/annual/by_indicator/balserv_2020-2023_A.parquet",
+      "size_bytes": 7457,
+      "size_kb": 7.28
+    }
+  ],
+  "summary_by_dataset": {
+    "industry": {
+      "files": 1,
+      "total_size_kb": 84.18
+    },
+    "national": {
+      "files": 165,
+      "total_size_kb": 6221.899999999998
+    },
+    "international": {
+      "files": 2,
+      "total_size_kb": 14.530000000000001
+    }
+  }
+}
