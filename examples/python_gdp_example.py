@@ -38,7 +38,7 @@ def get_gdp_data(years='2020,2021,2022,2023,2024'):
     data = beaapi.get_data(
         API_KEY,
         datasetname='NIPA',
-        TableName='T10101',  # GDP Summary table
+        TableName='T10105',  # GDP in current dollars
         Frequency='Q',        # Quarterly data
         Year=years
     )
@@ -54,22 +54,24 @@ def analyze_gdp(df):
         df: DataFrame with GDP data
     """
     # Filter for main GDP line (Line 1)
-    gdp = df[df['LineNumber'] == '1'].copy()
+    gdp = df[df['LineNumber'] == 1].copy()
 
-    # Convert DataValue to numeric
+    # Convert DataValue to numeric and handle unit multiplier
     gdp['DataValue'] = pd.to_numeric(gdp['DataValue'])
+    # UNIT_MULT of 6 means millions, so divide by 1M to get trillions
+    gdp['GDP_Trillions'] = gdp['DataValue'] / 1_000_000
 
     # Calculate quarter-over-quarter growth
     gdp = gdp.sort_values('TimePeriod')
-    gdp['QoQ_Growth'] = gdp['DataValue'].pct_change() * 100
+    gdp['QoQ_Growth'] = gdp['GDP_Trillions'].pct_change() * 100
 
     print("\n=== GDP Summary Statistics ===")
     print(f"Latest Quarter: {gdp.iloc[-1]['TimePeriod']}")
-    print(f"Latest GDP: ${gdp.iloc[-1]['DataValue']:.1f} billion")
+    print(f"Latest GDP: ${gdp.iloc[-1]['GDP_Trillions']:.2f} trillion")
     print(f"Latest QoQ Growth: {gdp.iloc[-1]['QoQ_Growth']:.2f}%")
-    print(f"\nAverage GDP: ${gdp['DataValue'].mean():.1f} billion")
-    print(f"Min GDP: ${gdp['DataValue'].min():.1f} billion")
-    print(f"Max GDP: ${gdp['DataValue'].max():.1f} billion")
+    print(f"\nAverage GDP: ${gdp['GDP_Trillions'].mean():.2f} trillion")
+    print(f"Min GDP: ${gdp['GDP_Trillions'].min():.2f} trillion")
+    print(f"Max GDP: ${gdp['GDP_Trillions'].max():.2f} trillion")
 
     return gdp
 
@@ -83,22 +85,17 @@ def visualize_gdp(gdp):
     fig, (ax1, ax2) = plt.subplots(2, 1, figsize=(14, 10))
 
     # Plot 1: GDP Level
-    ax1.plot(range(len(gdp)), gdp['DataValue'],
+    ax1.plot(range(len(gdp)), gdp['GDP_Trillions'],
              marker='o', linewidth=2, markersize=4, color='#1f77b4')
     ax1.set_title('U.S. Gross Domestic Product (Quarterly)', fontsize=16, fontweight='bold')
     ax1.set_xlabel('Quarter', fontsize=12)
-    ax1.set_ylabel('GDP (Billions of Dollars)', fontsize=12)
+    ax1.set_ylabel('GDP (Trillions of Dollars)', fontsize=12)
     ax1.grid(True, alpha=0.3)
     ax1.set_xticks(range(0, len(gdp), 2))
     ax1.set_xticklabels(gdp['TimePeriod'].iloc[::2], rotation=45, ha='right')
 
-    # Add annotations for min and max
-    max_idx = gdp['DataValue'].idxmax()
-    min_idx = gdp['DataValue'].idxmin()
-    max_val = gdp.loc[max_idx, 'DataValue']
-    min_val = gdp.loc[min_idx, 'DataValue']
-    max_period = gdp.loc[max_idx, 'TimePeriod']
-    min_period = gdp.loc[min_idx, 'TimePeriod']
+    # Add grid and formatting
+    # (Removed annotation code that wasn't being used)
 
     # Plot 2: Quarter-over-Quarter Growth Rate
     growth_data = gdp[gdp['QoQ_Growth'].notna()]
